@@ -19,7 +19,7 @@
     "hbo": 31,
     "iraq": 39,
     "jazeera": 33,
-    "jordan": 12,
+    "jordan": 13,
     "kuwait": 22,
     "lebanon": 8,
     "libya": 2,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 299,
-    "kids": 519,
-    "movies": 931,
-    "music": 894,
-    "news": 1670,
-    "other": 11845,
-    "sports": 649
+    "documentary": 303,
+    "kids": 523,
+    "movies": 935,
+    "music": 891,
+    "news": 1681,
+    "other": 11832,
+    "sports": 651
   },
-  "total_channels": 16724
+  "total_channels": 16729
 }
