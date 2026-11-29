@@ -1,7 +1,7 @@
 {
   "brands": {
     "abudhabi": 4,
-    "algeria": 131,
+    "algeria": 134,
     "arabiya": 29,
     "bahrain": 5,
     "bbc": 119,
@@ -19,7 +19,7 @@
     "hbo": 31,
     "iraq": 39,
     "jazeera": 33,
-    "jordan": 13,
+    "jordan": 12,
     "kuwait": 22,
     "lebanon": 8,
     "libya": 2,
@@ -49,12 +49,12 @@
   },
   "categories": {
     "documentary": 304,
-    "kids": 522,
-    "movies": 916,
-    "music": 889,
-    "news": 1666,
-    "other": 11894,
-    "sports": 646
+    "kids": 523,
+    "movies": 934,
+    "music": 899,
+    "news": 1670,
+    "other": 11858,
+    "sports": 650
   },
   "total_channels": 16751
 }
