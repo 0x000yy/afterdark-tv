@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: India
-#TOTAL: 31
+#TOTAL: 33
 
 #EXTINF:-1,NDTV India
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
@@ -54,6 +54,10 @@ https://nw18live.cdn.jio.com/bpk-tv/News18_Kannada_NW18_MOB/output01/index.m3u8
 https://www.youtube.com/@News18Telugu/live
 #EXTINF:-1,News18 Marathi Ⓨ
 https://www.youtube.com/@News18Marathi/live
+#EXTINF:-1,News18 Lokmat
+https://nw18live.cdn.jio.com/bpk-tv/News18_Lokmat_NW18_MOB/output01/index.m3u8
+#EXTINF:-1,ABP Majha
+https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 #EXTINF:-1,WION Ⓨ
 https://www.youtube.com/@WION/live
 #EXTINF:-1,Mirror Now Ⓨ
