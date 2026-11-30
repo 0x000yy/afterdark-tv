@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Hungary
-#TOTAL: 51
+#TOTAL: 50
 
 #EXTINF:-1,M1 Ⓖ
 http://141.94.193.53:80/M1_HD/index.m3u8
@@ -20,8 +20,6 @@ http://141.94.193.53:80/RTL_HD/index.m3u8
 http://141.94.193.53:80/TV2_HD/index.m3u8
 #EXTINF:-1,ATV
 http://141.94.193.53:80/ATV_HD/index.m3u8
-#EXTINF:-1,Hír TV
-https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1,ErdélyTV Ⓨ
 https://www.youtube.com/channel/UCS5t4xWMT6lIZ9tcPROUd5A/live
 #EXTINF:-1,TV4

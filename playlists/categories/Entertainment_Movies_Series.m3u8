@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Entertainment;Movies;Series
+#TOTAL: 1
+
+#EXTINF:-1,Primired (1080p) [Not 24/7]
+https://cdn.40mediagroup.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8

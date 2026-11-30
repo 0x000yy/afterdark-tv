@@ -1,9 +1,11 @@
 #EXTM3U
 #GROUP: Poland
-#TOTAL: 12
+#TOTAL: 13
 
 #EXTINF:-1,Belsat
 https://iptv.prosto.tv/ch171/index.m3u8
+#EXTINF:-1,4 Fun TV Ⓢ
+https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
 #EXTINF:-1,Monster Jam (720p)
 https://jmp2.uk/plu-65bcc9c8d77d450008b34c6b.m3u8
 #EXTINF:-1,Nickelodeon (Poland) (576i) Ⓢ
