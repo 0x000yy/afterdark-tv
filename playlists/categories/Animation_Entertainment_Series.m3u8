@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Animation;Entertainment;Series
+#TOTAL: 1
+
+#EXTINF:-1,TL+ (1080p)
+https://cdn.40mediagroup.com/live/c7eds/TLMasSV/SA_LIVE_hls_enc/master.m3u8

@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-kuwait.m3u8
-#DATE: 2026-11-30 08:37:09 UTC
+#DATE: 2026-12-01 02:21:19 UTC
 #TOTAL: 22
 
 #EXTINF:-1 tvg-id="KTV.kr@SD" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="Legislative;News",KTV (South Korea) (1080p)
@@ -39,11 +39,11 @@ https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 https://w1.manasat.com/ktv/smil:ktv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CKTVDT" group-title="غير مصنف",Ici Radio-Canada Télé Saguenay/Lac-St-Jean (CKTV-DT) [Geo-blocked]
 https://rcavlive.akamaized.net/hls/live/704023/cancktv/master.m3u8
-#EXTINF:-1 tvg-id="KTV.at@SD" group-title="غير مصنف",K-TV (720p)
+#EXTINF:-1 tvg-id="KTV.at@SD" tvg-logo="https://i.imgur.com/RYbR4Sf.png" group-title="Religious",K-TV (720p)
 https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 #EXTINF:-1 tvg-id="KecskemetiTV.hu@SD" group-title="غير مصنف",Kecskemeti TV (416p) [Not 24/7]
 https://eurobioinvest.hu:444/live/ktv.m3u8
-#EXTINF:-1 tvg-id="KTV.ug@SD" group-title="غير مصنف",KTV (1080p)
+#EXTINF:-1 tvg-id="KTV.ug@SD" tvg-logo="https://i.imgur.com/IA8Srft.jpg" group-title="General",KTV (Uganda) (1080p)
 https://stream.kingdommediaug.com/ktv/video.m3u8
 #EXTINF:-1 tvg-id="KTVBangla.in@SD" group-title="غير مصنف",KTV Bangla (720p)
 https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8
