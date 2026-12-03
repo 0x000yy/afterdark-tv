@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Outdoor
-#TOTAL: 54
+#TOTAL: 51
 
 #EXTINF:-1,Agro TV (Bulgaria) (480p)
 https://restr2.bgtv.bg/agro/hls/agro.m3u8
@@ -32,6 +32,8 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 https://fms.premio.link/fishingtv/playlist.m3u8
 #EXTINF:-1,Pesca e Caccia (720p)
 http://102.129.186.182:81/pescacaccia/index.m3u8
+#EXTINF:-1,Outdoor Channel HD (720p)
+http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTINF:-1,El Mundo del Campo (1080p)
 http://181.78.21.38:8000/play/a040/index.m3u8
 #EXTINF:-1,TVAgro (1080p)
@@ -48,8 +50,6 @@ http://170.83.49.66:8083/CANALRURALHD/index.m3u8
 http://190.128.214.97:64333/play/a006/index.m3u8
 #EXTINF:-1,Terra Viva (720p)
 http://45.177.114.115/TERRAVIVA/index.m3u8
-#EXTINF:-1,Outdoor Channel HD (720p)
-http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTINF:-1,Agricultura TV (1080p)
 https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8
 #EXTINF:-1,Chacra TV (1080p)
@@ -80,12 +80,6 @@ https://fs.uplink.kz/ohota_i_ribalka/index.m3u8?token=onlinetv2
 http://stream.mcquack.net/264/index.m3u8
 #EXTINF:-1,Horse & Country TV (1080p)
 https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
-#EXTINF:-1,Swamiji TV American (1080p) [Not 24/7]
-https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamUS.smil/playlist.m3u8
-#EXTINF:-1,Swamiji TV Australian (1080p) [Not 24/7]
-https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
-#EXTINF:-1,Swamiji TV European (1080p) [Not 24/7]
-https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 #EXTINF:-1,ANIMAL KINGDOM (720p)
 https://cdn6.goprimetime.info/feed/202306140918/LC18/index.m3u8
 #EXTINF:-1,30A Darcizzle Offshore (720p)
