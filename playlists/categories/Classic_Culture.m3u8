@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Classic;Culture
+#TOTAL: 1
+
+#EXTINF:-1,Patefona TV (720p)
+https://tv.patefona.com/tv/live.m3u8
