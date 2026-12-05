@@ -1,12 +1,12 @@
 {
   "brands": {
     "abudhabi": 6,
-    "algeria": 112,
+    "algeria": 111,
     "arabiya": 28,
     "bahrain": 5,
     "bbc": 117,
     "bein": 9,
-    "canal": 516,
+    "canal": 518,
     "cartoon": 155,
     "cnn": 40,
     "dazn": 8,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 295,
-    "kids": 514,
-    "movies": 894,
-    "music": 883,
-    "news": 1678,
-    "other": 11872,
-    "sports": 642
+    "documentary": 296,
+    "kids": 510,
+    "movies": 896,
+    "music": 895,
+    "news": 1677,
+    "other": 11871,
+    "sports": 639
   },
-  "total_channels": 16691
+  "total_channels": 16697
 }
