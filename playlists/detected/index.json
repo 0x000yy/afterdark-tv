@@ -6,16 +6,16 @@
     "bahrain": 5,
     "bbc": 117,
     "bein": 9,
-    "canal": 513,
+    "canal": 516,
     "cartoon": 155,
     "cnn": 40,
-    "dazn": 9,
-    "discovery": 44,
-    "disney": 46,
+    "dazn": 8,
+    "discovery": 45,
+    "disney": 48,
     "dubai": 12,
     "espn": 33,
     "eurosport": 33,
-    "fox": 86,
+    "fox": 87,
     "hbo": 38,
     "iraq": 38,
     "jazeera": 32,
@@ -27,7 +27,7 @@
     "mbc": 39,
     "morocco": 12,
     "movistar": 12,
-    "mtv": 96,
+    "mtv": 97,
     "natgeo": 35,
     "nba": 4,
     "nfl": 3,
@@ -50,11 +50,11 @@
   "categories": {
     "documentary": 295,
     "kids": 514,
-    "movies": 875,
-    "music": 884,
-    "news": 1670,
-    "other": 11818,
-    "sports": 646
+    "movies": 894,
+    "music": 883,
+    "news": 1678,
+    "other": 11872,
+    "sports": 642
   },
-  "total_channels": 16616
+  "total_channels": 16691
 }
