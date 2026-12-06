@@ -1,8 +1,10 @@
 #EXTM3U
 #GROUP: Documentary;News
-#TOTAL: 2
+#TOTAL: 3
 
 #EXTINF:-1,BTB Info (1080p)
 https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+#EXTINF:-1,Al Arabiya Programs (1280p)
+https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8
 #EXTINF:-1,30A Loomered TV
 https://30a-tv.com/loomer.m3u8

@@ -1,6 +1,8 @@
 #EXTM3U
 #GROUP: Entertainment;Movies
-#TOTAL: 1
+#TOTAL: 2
 
 #EXTINF:-1,Vinh Long TV 3 (720p)
 https://dethich.pw/thvl3/index.m3u8
+#EXTINF:-1,KCM
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8

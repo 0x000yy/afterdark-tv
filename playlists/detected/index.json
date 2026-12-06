@@ -1,14 +1,14 @@
 {
   "brands": {
     "abudhabi": 6,
-    "algeria": 111,
+    "algeria": 112,
     "arabiya": 28,
     "bahrain": 5,
     "bbc": 117,
     "bein": 9,
     "canal": 518,
-    "cartoon": 155,
-    "cnn": 40,
+    "cartoon": 156,
+    "cnn": 41,
     "dazn": 8,
     "discovery": 45,
     "disney": 48,
@@ -39,7 +39,7 @@
     "rotana": 18,
     "saudi": 10,
     "shahid": 2,
-    "sky": 46,
+    "sky": 47,
     "spacetoon": 18,
     "sudan": 2,
     "supersport": 17,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 296,
-    "kids": 510,
-    "movies": 896,
-    "music": 895,
-    "news": 1677,
-    "other": 11871,
-    "sports": 639
+    "documentary": 297,
+    "kids": 511,
+    "movies": 913,
+    "music": 904,
+    "news": 1687,
+    "other": 11910,
+    "sports": 643
   },
-  "total_channels": 16697
+  "total_channels": 16777
 }
