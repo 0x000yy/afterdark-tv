@@ -1,7 +1,9 @@
 #EXTM3U
 #GROUP: Ukraine
-#TOTAL: 23
+#TOTAL: 34
 
+#EXTINF:-1,1+1 Ukraina Ⓢ
+http://stream.mcquack.net/219/index.m3u8
 #EXTINF:-1,Suspilne Kultura
 http://stream.mcquack.net/435/index.m3u8
 #EXTINF:-1,Suspilne Sport
@@ -10,8 +12,28 @@ http://cdnua05.hls.tv/934/hls/8743361621b245838bee193c9ec28322/4856/stream.m3u8
 http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
 #EXTINF:-1,ICTV Serialy
 http://cdnua05.hls.tv/624/hls/f62d71219200da4130d13b21d23fb23c/4896/stream.m3u8
+#EXTINF:-1,Inter
+http://stream.mcquack.net/174/index.m3u8
+#EXTINF:-1,Novyi Kanal
+http://stream.mcquack.net/157/index.m3u8
+#EXTINF:-1,TET Ⓢ
+http://stream.mcquack.net/338/index.m3u8
+#EXTINF:-1,2+2 Ⓢ
+http://stream.mcquack.net/173/index.m3u8
+#EXTINF:-1,M1
+http://stream.mcquack.net/218/index.m3u8
+#EXTINF:-1,M2
+http://stream.mcquack.net/330/index.m3u8
+#EXTINF:-1,ПлюсПлюс Ⓢ
+http://stream.mcquack.net/339/index.m3u8
+#EXTINF:-1,K1
+http://stream.mcquack.net/270/index.m3u8
 #EXTINF:-1,XSport Ⓢ
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
+#EXTINF:-1,Enter-Film
+http://stream.mcquack.net/322/index.m3u8
+#EXTINF:-1,5 Kanal
+http://stream.mcquack.net/291/index.m3u8
 #EXTINF:-1,Суспільне Київ
 https://live-nstu.cdn-03.cosmonova.net.ua/mobile-app/main/nstu-kyiv/master.m3u8
 #EXTINF:-1,Суспільне Дніпро

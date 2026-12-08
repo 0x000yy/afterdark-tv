@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-jazeera.m3u8
-#DATE: 2026-12-07 08:28:56 UTC
-#TOTAL: 32
+#DATE: 2026-12-08 02:16:23 UTC
+#TOTAL: 31
 
 #EXTINF:-1 tvg-id="AlJazeeraDocumentary.qa@SD" tvg-logo="https://i.imgur.com/5dNJlLo.png" group-title="Documentary",Al Jazeera Documentary (1080p) [Geo-blocked]
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
@@ -43,8 +43,6 @@ https://fta.ektv.in/live/318/master.m3u8
 https://streams.tangotv.in/ALJAZEERAHD/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeera.qa@English" group-title="غير مصنف",Al Jazeera English
 https://cdn-7.pishow.tv/live/429/master.m3u8
-#EXTINF:-1 tvg-id="AlJazeera.qa@EnglishHD" group-title="غير مصنف",Al Jazeera English HD (576p)
-http://stream.mcquack.net/131/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" group-title="غير مصنف",Al Jazeera Mubasher (1080p)
 https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8
 #EXTINF:-1 tvg-id="AlJazeeraMubasher.qa@SD" group-title="غير مصنف",Al Jazeera Mubasher (1080p)

@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: UK
-#TOTAL: 40
+#TOTAL: 42
 
 #EXTINF:-1,BBC One Ⓖ
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_one_yorks/iptv_hd_abr_v1.m3u8
@@ -34,6 +34,10 @@ http://45.14.84.37/itv4/index.m3u8
 https://live.blaze.tv/live7/blaze/bitrate1.isml/live.m3u8
 #EXTINF:-1,Jewellery Maker
 https://lo3.gemporia.com/abrjewellerymaker/smil:livestreamFullHD.smil/playlist.m3u8
+#EXTINF:-1,Talking Pictures TV Ⓢ
+http://92.114.85.72:8000/play/a0la
+#EXTINF:-1,Together TV Ⓢ
+http://92.114.85.72:8000/play/a0j8
 #EXTINF:-1,CBBC Ⓖ
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:cbbc_hd/t=3840/v=pv14/b=5070016/main.m3u8
 #EXTINF:-1,CBeebies Ⓖ

@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Family
-#TOTAL: 40
+#TOTAL: 39
 
 #EXTINF:-1,Sevimli TV (1080p)
 https://stream8.cinerama.uz/1017/tracks-v1a1/playlist.m3u8
@@ -34,20 +34,18 @@ https://jmp2.uk/plu-5f515ebac01c0f00080e8439.m3u8
 https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8
 #EXTINF:-1,The Pet Collective Mexico (720p)
 https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1,Canal IPe (720p)
-http://187.102.210.46/IPE/index.m3u8
 #EXTINF:-1,ANTENNA Family
 https://live.antenna-tv.com/dlya-semi/index.m3u8
 #EXTINF:-1,STS (576p)
 http://31.148.5.241/kanal_13/index.m3u8
-#EXTINF:-1,STS HD (1080p)
-http://stream.mcquack.net/138/index.m3u8
 #EXTINF:-1,STS Love (576i)
 https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8
-#EXTINF:-1,The Pet Collective UK (720p)
-https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1,Canal IPe (720p)
+http://187.102.210.46/IPE/index.m3u8
 #EXTINF:-1,The Pet Collective Sweden (720p)
 https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1,The Pet Collective UK (720p)
+https://the-pet-collective-international-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1,The Pet Collective Spain (720p)
 https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1,The Pet Collective Poland (720p)

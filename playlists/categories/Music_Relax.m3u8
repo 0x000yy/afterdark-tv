@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Music;Relax
+#TOTAL: 1
+
+#EXTINF:-1,Pleasant Programming (1080p)
+https://hls.botflix.tv/pleasant-programming/index.m3u8

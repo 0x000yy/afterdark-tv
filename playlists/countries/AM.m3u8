@@ -1,0 +1,8 @@
+#EXTM3U
+#COUNTRY: AM
+#TOTAL: 2
+
+#EXTINF:-1,Kentron TV Ⓢ
+http://stream.mcquack.net/39/index.m3u8
+#EXTINF:-1,Armenia TV Ⓢ
+http://stream.mcquack.net/175/index.m3u8
