@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Cooking
-#TOTAL: 36
+#TOTAL: 37
 
 #EXTINF:-1,Kitchen TV (576p)
 http://213.91.179.28:8000/play/a03n
@@ -16,6 +16,8 @@ http://103.250.28.74:8000/play/a02x/index.m3u8
 https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
 #EXTINF:-1,Dens Food Channel [Not 24/7]
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
+#EXTINF:-1,Jordan Kitchen (1080p)
+https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
 #EXTINF:-1,Chefi la cutite (576p)
 https://live77cdn2.antenaplay.ro/live2_sport05/live2_sport05.m3u8
 #EXTINF:-1,Chefi.ro (1080p)
