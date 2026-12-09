@@ -1,12 +1,12 @@
 {
   "brands": {
-    "abudhabi": 6,
+    "abudhabi": 4,
     "algeria": 108,
     "arabiya": 28,
     "bahrain": 5,
     "bbc": 116,
     "bein": 12,
-    "canal": 530,
+    "canal": 529,
     "cartoon": 160,
     "cnn": 41,
     "dazn": 8,
@@ -28,11 +28,11 @@
     "morocco": 12,
     "movistar": 13,
     "mtv": 98,
-    "natgeo": 35,
+    "natgeo": 36,
     "nba": 4,
     "nfl": 3,
     "nick": 79,
-    "oman": 151,
+    "oman": 156,
     "osn": 2,
     "palestine": 10,
     "qatar": 17,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 292,
-    "kids": 509,
-    "movies": 895,
-    "music": 882,
-    "news": 1677,
-    "other": 11784,
-    "sports": 631
+    "documentary": 291,
+    "kids": 504,
+    "movies": 900,
+    "music": 886,
+    "news": 1686,
+    "other": 11772,
+    "sports": 627
   },
-  "total_channels": 16588
+  "total_channels": 16583
 }

@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST: detected/brand-nfl.m3u8
-#DATE: 2026-12-08 23:46:10 UTC
+#DATE: 2026-12-09 11:40:51 UTC
 #TOTAL: 3
 
-#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" group-title="غير مصنف",Sky Sports NFL (720p)
+#EXTINF:-1 tvg-id="SkySportsNFL.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1333.png" group-title="Sports",Sky Sports NFL (720p)
 https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-logo="https://i.imgur.com/mPGtwAP.png" group-title="Sports",NFL Channel (720p)
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8

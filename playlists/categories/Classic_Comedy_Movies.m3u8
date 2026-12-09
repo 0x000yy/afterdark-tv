@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Classic;Comedy;Movies
+#TOTAL: 1
+
+#EXTINF:-1,Riah TV (720p)
+https://tv.riahstudio.com/live.m3u8

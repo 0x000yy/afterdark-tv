@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-spacetoon.m3u8
-#DATE: 2026-12-08 23:46:10 UTC
+#DATE: 2026-12-09 11:40:51 UTC
 #TOTAL: 18
 
 #EXTINF:-1 tvg-id="PTV.ua@SD" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="News",PTV (Ukraine) (720p)
@@ -23,7 +23,7 @@ https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="PTV.bo@SD" group-title="غير مصنف",PTV (720p)
 https://tv3.bitstreaming.net/hls/ptv-bolivia.m3u8
-#EXTINF:-1 tvg-id="PlzenTV.cz@SD" tvg-logo="https://i.imgur.com/TxLKSqL.png" group-title="General",Plzen TV (1080p)
+#EXTINF:-1 tvg-id="PlzenTV.cz@SD" group-title="غير مصنف",Plzeň TV (1080p)
 https://vysilani.zaktv.cz/broadcast/hls/ptv/index.m3u8
 #EXTINF:-1 tvg-id="KordiaTV.nz@SD" group-title="غير مصنف",Kordia TV (1080p)
 https://ptvlive.kordia.net.nz/out/v1/3fc2254c865a457c8d7fbbce227a2aae/index.m3u8

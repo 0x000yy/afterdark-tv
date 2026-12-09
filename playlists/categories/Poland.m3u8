@@ -1,7 +1,9 @@
 #EXTM3U
 #GROUP: Poland
-#TOTAL: 13
+#TOTAL: 14
 
+#EXTINF:-1,Belsat
+https://iptv.prosto.tv/ch171/index.m3u8
 #EXTINF:-1,4 Fun TV Ⓢ
 https://stream.4fun.tv:8888/sd/4fun_sd_high.m3u8
 #EXTINF:-1,Monster Jam (720p)

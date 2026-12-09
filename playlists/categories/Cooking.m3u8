@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Cooking
-#TOTAL: 37
+#TOTAL: 38
 
 #EXTINF:-1,Kitchen TV (576p)
 http://213.91.179.28:8000/play/a03n
@@ -8,14 +8,14 @@ http://213.91.179.28:8000/play/a03n
 https://freem3u.xyz/api/live/play.m3u8?vid=215
 #EXTINF:-1,Canal+ Kuchnia (576i)
 http://92.114.85.87:8019/play/a009/index.m3u8
+#EXTINF:-1,Dens Food Channel [Not 24/7]
+https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1,Food Network (Hungary)
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1,Masala TV (576p)
 http://103.250.28.74:8000/play/a02x/index.m3u8
 #EXTINF:-1,GEM Food
 https://ca-rt.onetv.app/gemfood/index-0.m3u8?token=onetv202
-#EXTINF:-1,Dens Food Channel [Not 24/7]
-https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1,Jordan Kitchen (1080p)
 https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8
 #EXTINF:-1,Chefi la cutite (576p)
@@ -46,6 +46,8 @@ https://stream8.cinerama.uz/1035/tracks-v1a1/mono.m3u8
 https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1,Food Network (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
+#EXTINF:-1,Food Network (Romania) HD (1080i)
+http://92.83.151.161:8808/play/a050/index.m3u8
 #EXTINF:-1,America's Test Kitchen (720p)
 https://jmp2.uk/plu-5e84f54a82f05300080e6746.m3u8
 #EXTINF:-1,BBC Food (1080p)
