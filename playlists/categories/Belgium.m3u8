@@ -1,7 +1,9 @@
 #EXTM3U
 #GROUP: Belgium
-#TOTAL: 5
+#TOTAL: 6
 
+#EXTINF:-1,RTL-Be
+https://tvi-live-hls.akamaized.net/hls/live/2038650/TVI-Live-HLS/master.m3u8
 #EXTINF:-1,La Une
 http://145.239.5.177/329/index.m3u8
 #EXTINF:-1,Tipik

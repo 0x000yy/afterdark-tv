@@ -4,32 +4,32 @@
 
 #EXTINF:-1,Shift TV (1080p)
 https://hls.shift.tv/live/shifttv/playlist.m3u8
-#EXTINF:-1,Pluto TV Motor (Sweden)
-https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8
 #EXTINF:-1,100% Auto Moto TV (406p) [Not 24/7]
 http://100automoto.tv:1935/bgtv1/autotv/playlist.m3u8
+#EXTINF:-1,Pluto TV Motor (Sweden)
+https://jmp2.uk/plu-68ac52fac9b5923e0585578b.m3u8
 #EXTINF:-1,Canal Motor (720p)
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
 #EXTINF:-1,Pluto TV Motor (Sweden) NO
 https://jmp2.uk/plu-68ac52b05190a45dc990ee39.m3u8
-#EXTINF:-1,Pluto TV Motor (Sweden) DK
-https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
 #EXTINF:-1,Avtoradio Ukraine
 http://138.201.201.47//playlist.php?id=avtoradio_fm
+#EXTINF:-1,Pluto TV Motor (Sweden) DK
+https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
 #EXTINF:-1,TVN Turbo (720p)
 http://91.226.96.110:5555/tvnturbo/index.m3u8
 #EXTINF:-1,Automoto la chaine (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1,Discovery Turbo (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1,Pluto TV Cars CA
-https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
 #EXTINF:-1,Auto Plus (576p)
 http://31.148.48.15/Avto_Plus/index.m3u8
 #EXTINF:-1,Avto24 (576p)
 https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
 #EXTINF:-1,City Eden AutoGid [Not 24/7]
 https://cityeden.catcast.tv/content/47515/index.m3u8
+#EXTINF:-1,Pluto TV Cars CA
+https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
 #EXTINF:-1,Motorvision+ (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 #EXTINF:-1,Pluto TV Motor (Germany)
