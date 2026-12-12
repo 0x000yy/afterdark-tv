@@ -6,7 +6,7 @@
     "bahrain": 5,
     "bbc": 114,
     "bein": 12,
-    "canal": 533,
+    "canal": 530,
     "cartoon": 159,
     "cnn": 41,
     "dazn": 8,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 289,
+    "documentary": 288,
     "kids": 504,
-    "movies": 894,
+    "movies": 895,
     "music": 880,
-    "news": 1678,
-    "other": 11716,
-    "sports": 620
+    "news": 1680,
+    "other": 11701,
+    "sports": 618
   },
-  "total_channels": 16495
+  "total_channels": 16481
 }
