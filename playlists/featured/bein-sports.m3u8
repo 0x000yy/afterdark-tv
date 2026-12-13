@@ -1,8 +1,10 @@
 #EXTM3U
 #PLAYLIST: featured/bein-sports.m3u8
-#DATE: 2026-12-12 06:09:02 UTC
-#TOTAL: 9
+#DATE: 2026-12-13 04:38:20 UTC
+#TOTAL: 10
 
+#EXTINF:-1 tvg-id="beINSports.qa@MENA" group-title="غير مصنف",beIN Sports (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports1Turk.tr@SD" group-title="غير مصنف",beIN Sports 1 Turk
 http://57.129.0.61:1990/stream/117/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="Sports",beIN Sports USA (576p)

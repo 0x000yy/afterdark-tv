@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: News;Outdoor;Weather
+#TOTAL: 1
+
+#EXTINF:-1,CNM Noticias (720p)
+https://vivo.solumedia.com:19360/moreno953/moreno953.m3u8
