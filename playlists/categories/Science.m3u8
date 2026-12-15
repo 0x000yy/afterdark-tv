@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Science
-#TOTAL: 13
+#TOTAL: 14
 
 #EXTINF:-1,Eko TV (720p)
 https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
@@ -14,14 +14,16 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playli
 http://livealone302.iqilu.com/iqilu/nkpd.m3u8
 #EXTINF:-1,EXC TV (720p) [Not 24/7]
 https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
-#EXTINF:-1,.sci-fi (576p)
-http://31.148.48.15/SONY_SCI_FI/index.m3u8
+#EXTINF:-1,Discovery Science Latin America Brazil (720p)
+https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
 #EXTINF:-1,Cosmos TV (720p)
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
-#EXTINF:-1,InWonder (1080p)
-https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
+#EXTINF:-1,.sci-fi (576p)
+http://31.148.48.15/SONY_SCI_FI/index.m3u8
 #EXTINF:-1,Wonder (1080p)
 https://lds-wonder-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1,InWonder (1080p)
+https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
 #EXTINF:-1,Discovery Science Latin America (1080p)
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 #EXTINF:-1,Popular Science (1080p) [Geo-blocked]

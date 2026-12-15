@@ -1,13 +1,15 @@
 #EXTM3U
 #GROUP: Entertainment;Music
-#TOTAL: 6
+#TOTAL: 7
 
+#EXTINF:-1,Smash Radio TT (720p)
+https://nginx.smashradiott.com/hls/program/master.m3u8
 #EXTINF:-1,Mas Network Television (720p)
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
-#EXTINF:-1,LibelulaChile TV (720p)
-https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1,GO TV (720p)
 https://rds3.desdeparaguay.net/gotv/gotv/playlist.m3u8
+#EXTINF:-1,LibelulaChile TV (720p)
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8
 #EXTINF:-1,BEATTV (1080p)
 https://tv.beatfm.nl/live.m3u8
 #EXTINF:-1,Radio Carnaval TV (720p) [Not 24/7]
