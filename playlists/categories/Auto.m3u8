@@ -22,10 +22,10 @@ https://jmp2.uk/plu-68ac51dede4a734954b5a67a.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/automoto/live.livx/playlist.m3u8
 #EXTINF:-1,Discovery Turbo (Italy) (1080p)
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/TURBO/CMAF/index.m3u8
-#EXTINF:-1,Pluto TV Cars CA
-https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
 #EXTINF:-1,Discovery Turbo Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
+#EXTINF:-1,Pluto TV Cars CA
+https://jmp2.uk/plu-69c592dff0f1a7d732dc6e36.m3u8
 #EXTINF:-1,Auto Plus (576p)
 http://31.148.48.15/Avto_Plus/index.m3u8
 #EXTINF:-1,Avto24 (576p)
