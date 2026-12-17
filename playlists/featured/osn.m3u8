@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/osn.m3u8
-#DATE: 2026-12-16 21:13:38 UTC
-#TOTAL: 15
+#DATE: 2026-12-17 06:09:52 UTC
+#TOTAL: 14
 
 #EXTINF:-1 tvg-id="OSN.ru@SD" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png" group-title="General",OSN (1080p)
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
@@ -16,8 +16,6 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
 #EXTINF:-1 tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png" group-title="Series",OSN Series Prime (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png" group-title="Movies",OSN Movies Action (1080p)
-http://116.90.120.151:8000/play/a0ax/index.m3u8
-#EXTINF:-1 tvg-id="OSNMoviesAction.ae@SD" group-title="غير مصنف",OSN Movies Action (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_action/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD" group-title="غير مصنف",OSN Movies Premiere (720p)
 http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8

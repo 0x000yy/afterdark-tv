@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-syria.m3u8
-#DATE: 2026-12-16 21:13:34 UTC
-#TOTAL: 10
+#DATE: 2026-12-17 06:09:45 UTC
+#TOTAL: 12
 
 #EXTINF:-1 tvg-id="Syri.al@SD" tvg-logo="https://i.imgur.com/EEHyKdL.jpeg" group-title="News",Syri (720p)
 https://stream.syritv.al/live/syritv/playlist.m3u8
@@ -15,6 +15,8 @@ https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8
 https://cdn.bestream.io/prime/prime.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" tvg-logo="https://i.imgur.com/FjuVuXF.jpeg" group-title="News",Syria TV (1080p)
 https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="SyrianNewsChannel.sy@SD" tvg-logo="https://i.imgur.com/G17eCq6.png" group-title="News",Syrian News Channel (1080p)
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria_news/index.m3u8
 #EXTINF:-1 tvg-id="Althania.sy@SD" group-title="غير مصنف",Althania
 https://qmcconnect.qa/api/StreamServices/arabictvsyria2/master.m3u8
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" group-title="غير مصنف",Syria TV (1080p)
@@ -23,3 +25,5 @@ https://qmcconnect.qa/api/StreamServices/arabictvsyria1/master.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6017
 #EXTINF:-1 tvg-id="SyriaTV.sy@SD" group-title="غير مصنف",Syria TV (1080p)
 https://svs.itworkscdn.net/syriatvlive/syriatv.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AlSouriyaTV.sy@HD" group-title="غير مصنف",Al-Souriya TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/sy/xx/syria/index.m3u8

@@ -1,8 +1,12 @@
 #EXTM3U
 #GROUP: Turkey
-#TOTAL: 2
+#TOTAL: 4
 
 #EXTINF:-1,TRT Spor 2 Ⓖ
 https://tv-trtspor2.medya.trt.com.tr/master.m3u8
 #EXTINF:-1,TRT Belgesel
 https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT EBA Ilkokul
+https://tv-e-okul00.medya.trt.com.tr/master.m3u8
+#EXTINF:-1,TRT EBA Lise
+https://tv-e-okul02.medya.trt.com.tr/master.m3u8
