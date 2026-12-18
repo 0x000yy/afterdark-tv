@@ -9,7 +9,7 @@
     "bein": 53,
     "canal": 530,
     "cartoon": 167,
-    "cnn": 42,
+    "cnn": 41,
     "dazn": 8,
     "discovery": 56,
     "disney": 49,
@@ -52,10 +52,10 @@
     "documentary": 298,
     "kids": 519,
     "movies": 939,
-    "music": 879,
-    "news": 1685,
-    "other": 11781,
+    "music": 887,
+    "news": 1695,
+    "other": 11761,
     "sports": 661
   },
-  "total_channels": 16667
+  "total_channels": 16665
 }

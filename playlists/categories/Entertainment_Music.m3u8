@@ -1,7 +1,9 @@
 #EXTM3U
 #GROUP: Entertainment;Music
-#TOTAL: 6
+#TOTAL: 7
 
+#EXTINF:-1,Smash Radio TT (720p)
+https://nginx.smashradiott.com/hls/program/master.m3u8
 #EXTINF:-1,Mas Network Television (720p)
 https://vs20.live.opencaster.com/masnetwork_695ba32a/index.m3u8
 #EXTINF:-1,LibelulaChile TV (720p)
