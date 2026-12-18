@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/osn.m3u8
-#DATE: 2026-12-17 18:06:35 UTC
-#TOTAL: 14
+#DATE: 2026-12-18 05:34:21 UTC
+#TOTAL: 15
 
 #EXTINF:-1 tvg-id="OSN.ru@SD" tvg-logo="https://www.osnmedia.ru/wp-content/uploads/2024/11/osn-logo-header.png" group-title="General",OSN (1080p)
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
@@ -23,6 +23,8 @@ http://edge01.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png" group-title="Movies",OSN Movies Hollywood (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="General",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 #EXTINF:-1 tvg-id="RTVHB.ba@SD" group-title="غير مصنف",RTV Herceg-Bosne (576p) [Not 24/7]
 https://prd-hometv-live-open.spectar.tv/ERO_1_083/playlist.m3u8
 #EXTINF:-1 tvg-id="PlutoTVLosnuevosdetectives.us@SD" tvg-logo="https://i.imgur.com/Iru8tqj.png" group-title="Undefined",Pluto TV Los nuevos detectives

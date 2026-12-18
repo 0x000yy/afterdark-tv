@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-osn.m3u8
-#DATE: 2026-12-17 18:06:31 UTC
-#TOTAL: 23
+#DATE: 2026-12-18 05:34:17 UTC
+#TOTAL: 26
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentary",Investigation Discovery Europe (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
@@ -11,6 +11,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="Undefined",The Filipino Channel Middle East (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
+#EXTINF:-1 tvg-id="AlSafwa.ae@SD" tvg-logo="https://i.imgur.com/bMk4O5E.png" group-title="Culture;News",Al Safwa (540p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/safwah/index.m3u8
 #EXTINF:-1 tvg-id="AlYawm.ae@SD" tvg-logo="https://i.imgur.com/0HYTK6w.png" group-title="Undefined",Al Yawm (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/alyawm/index.m3u8
 #EXTINF:-1 tvg-id="Cinema1.ae@SD" tvg-logo="https://i.imgur.com/qvfmqE1.png" group-title="Movies",Cinema 1 (540p)
@@ -33,6 +35,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
 #EXTINF:-1 tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png" group-title="General",OSN Showcase (720p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 tvg-id="OSNShowcaseClassics.ae@SD" tvg-logo="https://www.ooredoo.qa/web/wp-content/uploads/2025/01/OSNtv-Showcase-classic-494-wob.png" group-title="General",OSN Showcase Classics (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase_classics/index.m3u8
 #EXTINF:-1 tvg-id="NicktoonsArabia.ae@SD" group-title="غير مصنف",Nicktoons Arabia (1080i)
 http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8
 #EXTINF:-1 tvg-id="OSNMoviesPremiere.ae@SD" group-title="غير مصنف",OSN Movies Premiere (720p)
@@ -47,5 +51,7 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="TLCArabia.us@SD" tvg-logo="https://i.imgur.com/qcbUHtX.png" group-title="Lifestyle",TLC Arabia (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
-#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/TCM_2019.svg/revision/latest?cb=20191224233600" group-title="Movies",TCM Middle East (1080p)
+#EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" group-title="غير مصنف",TCM Middle East (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us@SD" group-title="غير مصنف",Discovery Family Middle East (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8

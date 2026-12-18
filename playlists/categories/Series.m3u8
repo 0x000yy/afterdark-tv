@@ -1,9 +1,19 @@
 #EXTM3U
 #GROUP: Series
-#TOTAL: 361
+#TOTAL: 363
 
 #EXTINF:-1,Sci Fi (Serbia) (720p)
 https://webtvstream.bhtelecom.ba/sci-fi.m3u8
+#EXTINF:-1,FreeTV Series Global
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8
+#EXTINF:-1,Savri Maranan
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
+#EXTINF:-1,Viva Telenovelas (1080p)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
+#EXTINF:-1,Star Crime (Bulgaria)
+http://213.91.179.28:8000/play/a0cs
+#EXTINF:-1,Star Life (Bulgaria)
+http://213.91.179.28:8000/play/a0cr
 #EXTINF:-1,7th Heaven
 https://jmp2.uk/plu-6728cab6e482950008b76d8c.m3u8
 #EXTINF:-1,Auction Hunters (Sweden)
@@ -36,64 +46,14 @@ https://jmp2.uk/plu-61c1900995f417000731a002.m3u8
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1612689771
 #EXTINF:-1,Wildfire
 https://jmp2.uk/plu-62beb0de371e6c000775930c.m3u8
-#EXTINF:-1,Savri Maranan
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8
-#EXTINF:-1,Viva Telenovelas (1080p)
-https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8
-#EXTINF:-1,Star Crime (Bulgaria)
-http://213.91.179.28:8000/play/a0cs
-#EXTINF:-1,Star Life (Bulgaria)
-http://213.91.179.28:8000/play/a0cr
-#EXTINF:-1,CTV Dla Ciebie TV
-http://90.183.52.46:4000/play/a065/index.m3u8
 #EXTINF:-1,Drama Channel (1080p)
 https://lb1-live-mv.v2h-cdn.com/hls/fdee/mvmalldd/mvmalldd.m3u8
-#EXTINF:-1,7th Heaven NO
-https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8
-#EXTINF:-1,Auction Hunters (Sweden) NO
-https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
-#EXTINF:-1,BET NO
-https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8
-#EXTINF:-1,Britain's Next Top Model NO
-https://jmp2.uk/plu-67a09e25c070cf00083c40fa.m3u8
-#EXTINF:-1,Bull NO
-https://jmp2.uk/plu-6964b9b97d2afdec4f9390f6.m3u8
-#EXTINF:-1,Dallas Cowboys Cheerleaders NO
-https://jmp2.uk/plu-64e77016324d190008291c13.m3u8
-#EXTINF:-1,Dating Naked UK NO
-https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8
-#EXTINF:-1,House of Lies NO
-https://jmp2.uk/plu-693ae65fab5959c036fa6c1e.m3u8
-#EXTINF:-1,Judge Judy (Sweden) NO
-https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8
-#EXTINF:-1,Luksusfellen Sverige
-https://jmp2.uk/plu-61c1e0f1d6d97900076ea16f.m3u8
-#EXTINF:-1,Medium (Sweden) NO
-https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8
-#EXTINF:-1,Nordisk krim fra Viaplay
-https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
-#EXTINF:-1,Pluto TV Overnaturlig
-https://jmp2.uk/plu-61c1e74354d923000731bf7c.m3u8
-#EXTINF:-1,Scorpion NO
-https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
-#EXTINF:-1,Skjonnhetsfellen Danmark
-https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
-#EXTINF:-1,The L Word NO
-https://jmp2.uk/plu-693ae4b616c2bba998852c21.m3u8
-#EXTINF:-1,Unga Mammor NO
-https://jmp2.uk/plu-61c1e1c445b45d0007aad03e.m3u8
-#EXTINF:-1,Wildfire NO
-https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
 #EXTINF:-1,Afra Series
 https://afrashls.wns.live/hls/stream.m3u8
 #EXTINF:-1,AVA Series
 https://avaserieshls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Persiana Series
 https://onehls.persiana.live/hls/stream.m3u8
-#EXTINF:-1,ON Cine
-https://freem3u.xyz/api/live/play.m3u8?vid=176
-#EXTINF:-1,ON Phim Viet (1080p)
-https://vmttv.dpdns.org/tv360?id=175
 #EXTINF:-1,7th Heaven DK
 https://jmp2.uk/plu-6728c9c85534bb0008b320a4.m3u8
 #EXTINF:-1,2900 Happiness
@@ -130,32 +90,76 @@ https://jmp2.uk/plu-693ae48864476d678e9b6235.m3u8
 https://jmp2.uk/plu-62b9b63d3bbe9000073c0a2d.m3u8
 #EXTINF:-1,AXN Black (Poland) (576i)
 http://92.114.85.87:8014/play/a00h/index.m3u8
+#EXTINF:-1,CTV Dla Ciebie TV
+http://90.183.52.46:4000/play/a065/index.m3u8
 #EXTINF:-1,Polsat Seriale (1080p)
 http://57.128.210.196:8080/196/index.m3u8
 #EXTINF:-1,Polsat Seriale HD (1080i)
 http://92.114.85.87:8014/play/a00a/index.m3u8
 #EXTINF:-1,Viasat Epic Drama Poland (1080p)
 http://92.114.85.87:8001/play/a00x/index.m3u8
+#EXTINF:-1,7th Heaven NO
+https://jmp2.uk/plu-6728ca75529ac9000830ab14.m3u8
+#EXTINF:-1,Auction Hunters (Sweden) NO
+https://jmp2.uk/plu-62da7159ca8f220008032730.m3u8
+#EXTINF:-1,BET NO
+https://jmp2.uk/plu-61dd5bf8db0b8e00080804ff.m3u8
+#EXTINF:-1,Britain's Next Top Model NO
+https://jmp2.uk/plu-67a09e25c070cf00083c40fa.m3u8
+#EXTINF:-1,Bull NO
+https://jmp2.uk/plu-6964b9b97d2afdec4f9390f6.m3u8
+#EXTINF:-1,Dallas Cowboys Cheerleaders NO
+https://jmp2.uk/plu-64e77016324d190008291c13.m3u8
+#EXTINF:-1,Dating Naked UK NO
+https://jmp2.uk/plu-692edcff77f0147d69f19498.m3u8
+#EXTINF:-1,House of Lies NO
+https://jmp2.uk/plu-693ae65fab5959c036fa6c1e.m3u8
+#EXTINF:-1,Judge Judy (Sweden) NO
+https://jmp2.uk/plu-6380c428dd0f47000799907c.m3u8
+#EXTINF:-1,Luksusfellen Sverige
+https://jmp2.uk/plu-61c1e0f1d6d97900076ea16f.m3u8
+#EXTINF:-1,Medium (Sweden) NO
+https://jmp2.uk/plu-68f0f602a362b63a8df4efb4.m3u8
+#EXTINF:-1,Nordisk krim fra Viaplay
+https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
+#EXTINF:-1,Pluto TV Overnaturlig
+https://jmp2.uk/plu-61c1e74354d923000731bf7c.m3u8
+#EXTINF:-1,Scorpion NO
+https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
+#EXTINF:-1,Skjonnhetsfellen Danmark
+https://jmp2.uk/plu-643810f2e8a4aa0008ccf575.m3u8
+#EXTINF:-1,The L Word NO
+https://jmp2.uk/plu-693ae4b616c2bba998852c21.m3u8
+#EXTINF:-1,Unga Mammor NO
+https://jmp2.uk/plu-61c1e1c445b45d0007aad03e.m3u8
+#EXTINF:-1,Wildfire NO
+https://jmp2.uk/plu-62beb7d7fbf54600076abc7b.m3u8
+#EXTINF:-1,ON Cine
+https://freem3u.xyz/api/live/play.m3u8?vid=176
+#EXTINF:-1,ON Phim Viet (1080p)
+https://vmttv.dpdns.org/tv360?id=175
 #EXTINF:-1,Mireasa (720p)
 https://stream1.antenaplay.ro/live/MireasaExtra/playlist.m3u8
 #EXTINF:-1,Viasat Epic Drama Romania (576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
+#EXTINF:-1,CBC Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 #EXTINF:-1,DMC Drama (720p)
 http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1,MBC Masr Drama (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
 #EXTINF:-1,OSN Series Prime (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
-#EXTINF:-1,beIN Series 1 (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
-#EXTINF:-1,beIN Series 2 (720p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 #EXTINF:-1,Bab Al Hara (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8
 #EXTINF:-1,Maraya (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8
 #EXTINF:-1,Rotana Drama (1080p) [Geo-blocked]
 https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1,beIN Series 1 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_1/index.m3u8
+#EXTINF:-1,beIN Series 2 (720p)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_series_hd_2/index.m3u8
 #EXTINF:-1,Andromeda Italy (720p)
 https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8
 #EXTINF:-1,Donna TV (480p)
@@ -166,14 +170,12 @@ https://jmp2.uk/plu-60a2837f8154ab0007c4dcdf.m3u8
 https://jmp2.uk/plu-60b9ff2722bfa400072676ef.m3u8
 #EXTINF:-1,Pluto TV Serie Crime
 https://jmp2.uk/plu-608aa777b907770007e5d05d.m3u8
-#EXTINF:-1,Top Crime [Geo-blocked]
-https://live3-mediaset-it.akamaized.net/content/hls_h0_clr_vos/live/channel(lt)/index.m3u8
+#EXTINF:-1,Top Crime (1080p) [Geo-blocked]
+https://live02-seg.msf.cdn.mediaset.net/live/ch-lt/lt-clr.isml/index.m3u8
 #EXTINF:-1,MBC Drama USA (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8
 #EXTINF:-1,Tlnovelas Mexico (1080p)
 http://167.249.23.102:8000/play/a0g8/index.m3u8
-#EXTINF:-1,TNT Series Latin America (1080p)
-http://168.196.127.137:6001/play/a095/index.m3u8
 #EXTINF:-1,CSI: Miami BR
 https://jmp2.uk/plu-63eb9c5351f5d000085e8d7e.m3u8
 #EXTINF:-1,Diff'rent Strokes Arnold
@@ -222,22 +224,12 @@ https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1,TVI Ficcao (720p)
 https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvificcao.m3u8
-#EXTINF:-1,Memorias TV Series (1080p)
-http://190.60.41.52:25000/play/a053/index.m3u8
+#EXTINF:-1,TNT Series Latin America (1080p)
+http://168.196.127.137:6001/play/a095/index.m3u8
 #EXTINF:-1,AMC Series Latin America (1080p)
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1,TNT Series Latin America South
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
-#EXTINF:-1,Latina Clasicos (1080p)
-http://45.171.108.253:8888/LATINA/index.m3u8
-#EXTINF:-1,Europa Europa (1080p)
-http://38.252.238.18:8000/play/a01d/index.m3u8
-#EXTINF:-1,TNT Novelas (1080p)
-http://158.172.155.130:8000/play/a0at/index.m3u8
-#EXTINF:-1,13T (720p)
-https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
-#EXTINF:-1,Mega Ficcion (1080p)
-http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1,5 minut tishiny (1080p)
 https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 #EXTINF:-1,A2 (576p)
@@ -276,6 +268,16 @@ http://91.235.255.32:8001/1:0:1:6AC:3138:13E:820000:0:0:0
 https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8
 #EXTINF:-1,Viasat Epic Drama Ukraine (576p)
 http://195.189.60.253/118/index.m3u8
+#EXTINF:-1,Memorias TV Series (1080p)
+http://190.60.41.52:25000/play/a053/index.m3u8
+#EXTINF:-1,13T (720p)
+https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
+#EXTINF:-1,Mega Ficcion (1080p)
+http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
+#EXTINF:-1,Europa Europa (1080p)
+http://38.252.238.18:8000/play/a01d/index.m3u8
+#EXTINF:-1,TNT Novelas (1080p)
+http://158.172.155.130:8000/play/a0at/index.m3u8
 #EXTINF:-1,48 Hours CA
 https://jmp2.uk/plu-62e925bc68d18a00077bb990.m3u8
 #EXTINF:-1,Bar Rescue CA
@@ -318,6 +320,8 @@ https://jmp2.uk/plu-62e92e536f28870007fa9b3a.m3u8
 https://jmp2.uk/plu-62bdabbc5611f2000761ca30.m3u8
 #EXTINF:-1,Three's Company CA (720p)
 https://jmp2.uk/plu-64ca723a2bc49300081a8966.m3u8
+#EXTINF:-1,Latina Clasicos (1080p)
+http://45.171.108.253:8888/LATINA/index.m3u8
 #EXTINF:-1,Alerte a Malibu
 https://jmp2.uk/plu-60afaa535580be0007ac9ee4.m3u8
 #EXTINF:-1,Crime District (540p)
@@ -448,8 +452,8 @@ https://jmp2.uk/plu-60c343007bcabe0007242aa6.m3u8
 https://jmp2.uk/plu-60e45687313c5f0007bc8e94.m3u8
 #EXTINF:-1,Empenos a lo bestia
 https://jmp2.uk/plu-60218baa464ef900073168c1.m3u8
-#EXTINF:-1,La Rosa de Guadalupe (360p)
-https://app.viloud.tv/hls/channel/9c88161fe675b59d4b008c776f033960.m3u8
+#EXTINF:-1,La Rosa de Guadalupe (576p) [Not 24/7]
+http://192.168.1.36:8080/canal.m3u8
 #EXTINF:-1,Los archivos del FBI
 https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8
 #EXTINF:-1,Los Asesinatos de Midsomer
@@ -512,8 +516,8 @@ https://jmp2.uk/plu-5d51e2bceca5b4b2c0e06c50.m3u8
 https://jmp2.uk/plu-61b3b8c645b45d0007a9bb8d.m3u8
 #EXTINF:-1,Celebrity Name Game (1080p) [Geo-blocked]
 https://amg00353-amg00353c19-xumo-us-2608.playouts.now.amagi.tv/lionsgate-clbng/playlist.m3u8
-#EXTINF:-1,Cold Case Files (1080p)
-https://aegis-cloudfront-1.tubi.video/1e764712-0649-4946-bd7e-f1bbba3be6fa/playlist.m3u8
+#EXTINF:-1,Cold Case Files (1080p) [Geo-blocked]
+https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
 #EXTINF:-1,Cops
 https://jmp2.uk/plu-6400bc50953da40008b94668.m3u8
 #EXTINF:-1,CSI
@@ -532,8 +536,8 @@ https://jmp2.uk/plu-62bdaf3470f09a000714a2f6.m3u8
 https://amg00353-amg00353c40-xumo-us-4839.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,Doctor Who Classic (1080p)
 https://bbc-classicdrwho-1-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1,Dog the Bounty Hunter (1080p)
-https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8
+#EXTINF:-1,Dog the Bounty Hunter (720p)
+https://jmp2.uk/plu-6540fee72cf13100085d5a18.m3u8
 #EXTINF:-1,Don't Tell The Bride (1080p)
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1,Dynasty

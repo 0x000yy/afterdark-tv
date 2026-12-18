@@ -1,7 +1,13 @@
 #EXTM3U
 #COUNTRY: IR
-#TOTAL: 3
+#TOTAL: 6
 
+#EXTINF:-1,IRIB TV2
+https://ncdn.telewebion.ir/tv2/live/playlist.m3u8
+#EXTINF:-1,IRIB TV3
+https://ncdn.telewebion.ir/tv3/live/playlist.m3u8
+#EXTINF:-1,IRIB TV4 Ⓢ
+https://ncdn.telewebion.ir/tv4/live/playlist.m3u8
 #EXTINF:-1,Al-Alam News Network Ⓢ
 https://live2.alalam.ir/alalam.m3u8
 #EXTINF:-1,Press TV
