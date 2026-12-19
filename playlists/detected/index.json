@@ -1,7 +1,7 @@
 {
   "brands": {
     "abudhabi": 4,
-    "algeria": 112,
+    "algeria": 113,
     "arabiya": 33,
     "bahrain": 7,
     "baraem": 1,
@@ -49,13 +49,13 @@
     "yemen": 2
   },
   "categories": {
-    "documentary": 295,
-    "kids": 514,
-    "movies": 949,
-    "music": 878,
-    "news": 1685,
-    "other": 11704,
-    "sports": 649
+    "documentary": 296,
+    "kids": 509,
+    "movies": 948,
+    "music": 887,
+    "news": 1677,
+    "other": 11714,
+    "sports": 643
   },
   "total_channels": 16581
 }

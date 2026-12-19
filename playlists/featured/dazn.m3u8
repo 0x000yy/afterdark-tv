@@ -1,9 +1,9 @@
 #EXTM3U
 #PLAYLIST: featured/dazn.m3u8
-#DATE: 2026-12-19 05:23:52 UTC
+#DATE: 2026-12-19 17:23:26 UTC
 #TOTAL: 7
 
-#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" tvg-logo="https://i.imgur.com/yFCr5XX.png" group-title="Sports",DAZN F1
+#EXTINF:-1 tvg-id="DAZNF1.uk@Spain" group-title="غير مصنف",DAZN F1
 https://tvorb.net/ZTV/6918-live.m3u8
 #EXTINF:-1 tvg-id="DAZN1.uk@Germany" tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="Sports",DAZN 1 Germany
 http://45.142.104.86/stream/25/index.m3u8
