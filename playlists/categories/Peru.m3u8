@@ -1,6 +1,10 @@
 #EXTM3U
 #GROUP: Peru
-#TOTAL: 1
+#TOTAL: 3
 
+#EXTINF:-1,Panamericana TV
+http://45.171.108.253:8888/PANAMERICANA/index.m3u8
+#EXTINF:-1,ATV+ Noticias
+http://45.171.108.253:8888/ATV/index.m3u8
 #EXTINF:-1,ATV+ Noticias Ⓨ
 https://www.youtube.com/c/ATVNoticiasOficial/live
