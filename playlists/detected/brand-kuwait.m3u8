@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-kuwait.m3u8
-#DATE: 2026-12-19 17:23:25 UTC
+#DATE: 2026-12-20 05:17:03 UTC
 #TOTAL: 26
 
 #EXTINF:-1 tvg-id="KTV.kr@SD" tvg-logo="https://i.ibb.co/WkrLDJW/Screenshot-20230714-135036-removebg-preview.png" group-title="Legislative;News",KTV (South Korea) (1080p)
@@ -49,9 +49,9 @@ https://d1pz8zear993v8.cloudfront.net/hlsme/kathtv.m3u8
 https://ktvuzivo.rs/memfs/aa5f6ceb-b0e8-46a1-becf-348613489702.m3u8
 #EXTINF:-1 tvg-id="KecskemetiTV.hu@SD" group-title="غير مصنف",Kecskemeti TV (416p) [Not 24/7]
 https://eurobioinvest.hu:444/live/ktv.m3u8
+#EXTINF:-1 tvg-id="KamemeTV.ke@SD" tvg-logo="https://i.imgur.com/z0yttDX.png" group-title="General",Kameme TV (1080p)
+https://kamemetv.co.ke/hls/ktv.m3u8
 #EXTINF:-1 tvg-id="KTV.ug@SD" tvg-logo="https://i.imgur.com/IA8Srft.jpg" group-title="General",KTV (Uganda) (1080p)
 https://stream.kingdommediaug.com/ktv/video.m3u8
-#EXTINF:-1 tvg-id="KamemeTV.ke@SD" group-title="غير مصنف",Kameme TV (1080p)
-https://kamemetv.co.ke/hls/ktv.m3u8
 #EXTINF:-1 tvg-id="KTVBangla.in@SD" group-title="غير مصنف",KTV Bangla (720p)
 https://server.livelegitpro.in:9899/tribetv/tribetv/index.m3u8

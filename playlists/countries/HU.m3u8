@@ -1,6 +1,6 @@
 #EXTM3U
 #COUNTRY: HU
-#TOTAL: 50
+#TOTAL: 53
 
 #EXTINF:-1,M1 Ⓖ
 http://141.94.193.53:80/M1_HD/index.m3u8
@@ -71,11 +71,15 @@ http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
 #EXTINF:-1,EWTN TV
 https://hls.iptvservice.eu/hls/ewtn-hd.m3u8
 #EXTINF:-1,DikhTv Ⓨ
-http://88.212.7.14/live/dikh/playlist.m3u8
+https://www.youtube.com/c/DikhTvGipsyTv/live
 #EXTINF:-1,FehérvárTV
 https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
+#EXTINF:-1,Halom TV
+http://212.92.13.108:8080/live/livestream1.m3u8
 #EXTINF:-1,Kapos TV
 https://cloudfront44.lexanetwork.com:1344/relay01/broadcast004.sdp/playlist.m3u8
+#EXTINF:-1,Lóverseny közvetítés
+https://cloudfront41.lexanetwork.com:1344/xrelay/loverseny2.sdp/playlist.m3u8
 #EXTINF:-1,Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
 #EXTINF:-1,Kossuth Rádió
@@ -100,5 +104,7 @@ https://budapest-cache-1.antik.sk/live/hir_rm/index.m3u8
 https://budapest-cache-1.antik.sk/live/spirit_fm/index.m3u8
 #EXTINF:-1,Sláger FM
 https://budapest-cache-1.antik.sk/live/slager/index.m3u8
+#EXTINF:-1,Budakalász Ⓨ
+https://www.youtube.com/tvbudakalasz/live
 #EXTINF:-1,Putnok Városi TV
 http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8

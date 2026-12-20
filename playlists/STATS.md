@@ -1,15 +1,15 @@
 # 📊 إحصائيات IPTV Mega
 
-**آخر تحديث:** 2026-12-19 17:23:34 UTC
+**آخر تحديث:** 2026-12-20 05:17:11 UTC
 
 | القياس | القيمة |
 |---|---|
-| إجمالي القنوات | 16,581 |
-| عدد الفئات | 274 |
+| إجمالي القنوات | 16,587 |
+| عدد الفئات | 276 |
 | عدد الدول | 77 |
 | عدد اللغات | 0 |
 | عدد المصادر | 724 |
-| القنوات الكبرى المكتشفة | 1290 |
+| القنوات الكبرى المكتشفة | 1279 |
 | العلامات المكتشفة تلقائيًا | 47 |
 | الفئات المكتشفة تلقائيًا | 7 |
 
@@ -17,27 +17,27 @@
 
 - `bein-sports`: 38
 - `ssc`: 19
-- `sky-sports`: 13
-- `dazn`: 7
-- `espn`: 36
+- `sky-sports`: 16
+- `dazn`: 4
+- `espn`: 35
 - `eurosport`: 30
 - `super-sport`: 32
-- `fox-sports`: 6
-- `nba-tv`: 25
+- `fox-sports`: 5
+- `nba-tv`: 24
 - `nfl-network`: 3
 - `wwe`: 4
 - `al-jazeera`: 30
 - `al-arabiya`: 13
-- `bbc`: 107
+- `bbc`: 106
 - `cnn`: 43
-- `mbc`: 57
+- `mbc`: 56
 - `rotana`: 19
 - `osn`: 15
 - `shahid`: 2
-- `cartoon-network`: 55
-- `disney`: 47
-- `nickelodeon`: 107
+- `cartoon-network`: 54
+- `disney`: 42
+- `nickelodeon`: 102
 - `spacetoon`: 22
 - `nat-geo`: 3
-- `discovery`: 72
+- `discovery`: 76
 - `news`: 500
