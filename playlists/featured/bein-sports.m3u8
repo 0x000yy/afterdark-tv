@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/bein-sports.m3u8
-#DATE: 2026-12-20 05:17:04 UTC
-#TOTAL: 38
+#DATE: 2026-12-20 17:37:02 UTC
+#TOTAL: 39
 
 #EXTINF:-1 tvg-id="beIN4K.qa@UHD" tvg-logo="https://i.imgur.com/TTxh9tZ.png" group-title="General",beIN 4K (2160p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
@@ -59,6 +59,8 @@ http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8
 #EXTINF:-1 tvg-id="beINSports3Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/53/BeIN_Sports_3_2017_Rectangle.png/revision/latest/scale-to-width-down/1000?cb=20251213114000" group-title="Sports",beIN Sports 3 Turk (1080p)
 http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8
+#EXTINF:-1 tvg-id="beINSports4Turk.tr@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/96/Logo_bein_sports_4.png/revision/latest/scale-to-width-down/1000?cb=20251213115820" group-title="Sports",beIN Sports 4 Turk (1080p)
+http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_4/index.m3u8
 #EXTINF:-1 tvg-id="beINMovies3Drama.qa@SD" tvg-logo="https://i.imgur.com/STmIWSa.png" group-title="Movies",beIN Movies 3 Drama (720p)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_3/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra1.qa@SD" tvg-logo="https://i.imgur.com/O9lTxQA.png" group-title="Sports",beIN Sports Xtra 1 (1080p)

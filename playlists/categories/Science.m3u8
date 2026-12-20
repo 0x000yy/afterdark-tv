@@ -18,10 +18,10 @@ http://edge01.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
 #EXTINF:-1,Discovery Science Latin America Brazil (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
-#EXTINF:-1,.sci-fi (576p)
-http://31.148.48.15/SONY_SCI_FI/index.m3u8
 #EXTINF:-1,Cosmos TV (720p)
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
+#EXTINF:-1,.sci-fi (576p)
+http://31.148.48.15/SONY_SCI_FI/index.m3u8
 #EXTINF:-1,InWonder (1080p)
 https://amg00861-terninternation-inwonder-samsungau-1k63k.amagi.tv/playlist/amg00861-terninternation-inwonder-samsungau/playlist.m3u8
 #EXTINF:-1,Wonder (1080p)
