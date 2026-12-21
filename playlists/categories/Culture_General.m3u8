@@ -1,11 +1,9 @@
 #EXTM3U
 #GROUP: Culture;General
-#TOTAL: 4
+#TOTAL: 3
 
 #EXTINF:-1,TRT Genc (1440p) [Geo-blocked]
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
-#EXTINF:-1,TV5 Quebec Canada (1080p)
-http://23.133.220.149/TV5/index.m3u8
 #EXTINF:-1,zenith (1080p)
 https://live.azenagroup.com/zenith/index.ll.m3u8
 #EXTINF:-1,ATXN3 (1080p)
