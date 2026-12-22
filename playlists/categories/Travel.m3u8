@@ -12,10 +12,10 @@ https://streamer103.neterra.tv/travel/live.m3u8
 http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 #EXTINF:-1,U Travel
 http://194.213.121.1:4321/udp/228.0.0.42:1234
-#EXTINF:-1,TV Sayohi (1080p)
-https://live.teleradiocom.tj/16/3m.m3u8
 #EXTINF:-1,RTG TV (720p)
 http://31.148.48.15/RTG_HD/index.m3u8
+#EXTINF:-1,TV Sayohi (1080p)
+https://live.teleradiocom.tj/16/3m.m3u8
 #EXTINF:-1,Discover Pakistan (1080p)
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 #EXTINF:-1,Living Asia Channel (1080p)
@@ -42,6 +42,16 @@ https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8
 http://200.189.113.201/hls/tve.m3u8
 #EXTINF:-1,Sun Channel (720p)
 http://168.196.127.137:6001/play/a06p/index.m3u8
+#EXTINF:-1,Turismo Travel TV
+https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
+#EXTINF:-1,OEPM TV (720p)
+https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Teletur (720p) [Not 24/7]
+https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1,Turismo RDTV (720p) [Not 24/7]
+https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
+#EXTINF:-1,TV OFF (1080p)
+https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1,Teleputeshestviya (576p)
 http://31.148.48.15/Teleputeshestviya/index.m3u8
 #EXTINF:-1,Travel+Adventure (1080p)
@@ -50,16 +60,6 @@ http://31.148.48.15/Travel_Adventure_HD/index.m3u8
 http://77.232.131.211/TravelAdventureHD/index.m3u8
 #EXTINF:-1,Vkus (576p)
 http://178.134.1.158:8081/vkus/index.m3u8
-#EXTINF:-1,OEPM TV (720p)
-https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Teletur (720p) [Not 24/7]
-https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1,Turismo RDTV (720p) [Not 24/7]
-https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8
-#EXTINF:-1,Turismo Travel TV
-https://stmv3.voxtvhd.com.br/turismotraveltv/turismotraveltv/playlist.m3u8
-#EXTINF:-1,TV OFF (1080p)
-https://edge.enhdtv.com/tvoff/index.m3u8
 #EXTINF:-1,RTG int.
 http://213.91.179.28:8000/play/a0bw
 #EXTINF:-1,Travelxp 4K Czechia
