@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-nfl.m3u8
-#DATE: 2026-12-22 06:56:50 UTC
-#TOTAL: 3
+#DATE: 2026-12-22 19:31:28 UTC
+#TOTAL: 4
 
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/8/8f/NFL_Network_logo.svg/960px-NFL_Network_logo.svg.png" group-title="Sports",NFL Network (1080p)
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
@@ -9,3 +9,5 @@ http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-logo="https://i.imgur.com/mPGtwAP.png" group-title="Sports",NFL Channel (720p)
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
+#EXTINF:-1 tvg-id="NFLNetwork.us@SD" group-title="غير مصنف",NFL Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
