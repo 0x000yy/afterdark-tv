@@ -1,9 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-baraem.m3u8
-#DATE: 2026-12-22 19:31:28 UTC
-#TOTAL: 2
+#DATE: 2026-12-23 06:18:01 UTC
+#TOTAL: 1
 
 #EXTINF:-1 tvg-id="Baraem.qa@SD" tvg-logo="https://i.imgur.com/7woV4Cz.png" group-title="Kids",Baraem (1080p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
-#EXTINF:-1 tvg-id="Baraem.qa@SD" group-title="غير مصنف",Baraem (1080p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baraem/index.m3u8
