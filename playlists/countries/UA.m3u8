@@ -1,6 +1,6 @@
 #EXTM3U
 #COUNTRY: UA
-#TOTAL: 34
+#TOTAL: 35
 
 #EXTINF:-1,1+1 Ukraina Ⓢ
 http://stream.mcquack.net/219/index.m3u8
@@ -62,6 +62,8 @@ http://cdnua05.hls.tv/645/hls/f62d71219200da4130d13b21d23fb23c/4791/stream.m3u8
 http://95.67.106.242/mobile-app/main/freedom/master.m3u8
 #EXTINF:-1,24 Kanal
 http://streamvideol1.luxnet.ua/news24/smil:news24.stream.smil/playlist.m3u8
+#EXTINF:-1,Тернопіль 1
+https://ott.columbus.te.ua/ternopil1/index.m3u8
 #EXTINF:-1,Pervyy gorodskoy Odessa
 https://live.1tv.od.ua/stream1/channel1/playlist.m3u8
 #EXTINF:-1,Київ 24

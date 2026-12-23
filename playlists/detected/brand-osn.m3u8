@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-osn.m3u8
-#DATE: 2026-12-23 06:18:01 UTC
+#DATE: 2026-12-23 19:09:02 UTC
 #TOTAL: 28
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentary",Investigation Discovery Europe (1080p)
@@ -51,11 +51,11 @@ http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="BlippiFriends.uk@SD" group-title="غير مصنف",Blippi & Friends (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannel.ph@APACEMEA" group-title="غير مصنف",The Filipino Channel (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="TLCArabia.us@SD" tvg-logo="https://i.imgur.com/qcbUHtX.png" group-title="Lifestyle",TLC Arabia (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us@SD" group-title="غير مصنف",Discovery Family Middle East (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 #EXTINF:-1 tvg-id="TCMMiddleEast.us@SD" group-title="غير مصنف",TCM Middle East (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
-#EXTINF:-1 tvg-id="TheFilipinoChannelMiddleEast.us@SD" group-title="غير مصنف",The Filipino Channel Middle East (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8

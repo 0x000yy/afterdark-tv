@@ -1,7 +1,9 @@
 #EXTM3U
 #COUNTRY: HR
-#TOTAL: 11
+#TOTAL: 12
 
+#EXTINF:-1,HRT 1 Ⓖ
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT1/default/index.mpd
 #EXTINF:-1,RTL
 https://d1cs5tlhj75jxe.cloudfront.net/rtl/playlist.m3u8
 #EXTINF:-1,HRT 3

@@ -1,0 +1,6 @@
+#EXTM3U
+#COUNTRY: MO
+#TOTAL: 1
+
+#EXTINF:-1,TDM Information
+https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
