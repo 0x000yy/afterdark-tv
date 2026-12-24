@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/nfl-network.m3u8
-#DATE: 2026-12-24 06:18:44 UTC
-#TOTAL: 4
+#DATE: 2026-12-24 19:01:35 UTC
+#TOTAL: 5
 
 #EXTINF:-1 tvg-id="NFLChannel.us@SD" tvg-logo="https://i.imgur.com/mPGtwAP.png" group-title="Sports",NFL Channel (720p)
 https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
@@ -9,5 +9,7 @@ https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 #EXTINF:-1 tvg-id="NFLNetwork.us@SD" group-title="غير مصنف",NFL Network (1080p)
 http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
+#EXTINF:-1 tvg-id="NFLRedZone.us@SD" tvg-logo="https://i.imgur.com/5lPqQj5.png" group-title="Sports",NFL RedZone (1080p) [Not 24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-id="NickelodeonFlanders.be@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="Kids",Nickelodeon Flanders
 http://93.92.17.139:9981/stream/channelid/788918401?profile=pass

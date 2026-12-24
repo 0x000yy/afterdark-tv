@@ -1,12 +1,14 @@
 #EXTM3U
 #PLAYLIST: detected/brand-osn.m3u8
-#DATE: 2026-12-24 06:18:42 UTC
-#TOTAL: 28
+#DATE: 2026-12-24 19:01:33 UTC
+#TOTAL: 29
 
 #EXTINF:-1 tvg-id="InvestigationDiscoveryEurope.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Documentary",Investigation Discovery Europe (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-id="CinemaOneGlobal.ph@SD" tvg-logo="https://i.imgur.com/zN8mfDR.png" group-title="Movies",Cinema One Global (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/c1/index.m3u8
+#EXTINF:-1 tvg-id="TheFilipinoChannel.ph@APACEMEA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/The_Filipino_Channel_2011_logo.svg/960px-The_Filipino_Channel_2011_logo.svg.png" group-title="General",The Filipino Channel (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png" group-title="Entertainment",OSN Yahala (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
 #EXTINF:-1 tvg-id="OSNYahalaBilArabi.ae@SD" tvg-logo="https://i.imgur.com/963jtZb.png" group-title="Undefined",OSN Yahala Bil Arabi (1080p)
@@ -45,14 +47,14 @@ http://edge02.cdn.omxx.net:80/live/ar/ae/osn/movies_premiere/index.m3u8
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 #EXTINF:-1 tvg-id="MCMTop.fr@SD" tvg-logo="https://i.imgur.com/EVtWQLd.png" group-title="Music",MCM Top (France) (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
+#EXTINF:-1 tvg-id="MoonbugKids.uk@SD" tvg-logo="https://i.imgur.com/auecTS3.png" group-title="Kids",Moonbug Kids (1080p)
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 #EXTINF:-1 tvg-id="CartoonNetworkMENA.uk@SD" group-title="غير مصنف",Cartoon Network MENA (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-id="AnimalPlanetEurope.uk@SD" group-title="غير مصنف",Animal Planet Europe (540p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-id="BlippiFriends.uk@SD" group-title="غير مصنف",Blippi & Friends (720p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
-#EXTINF:-1 tvg-id="TheFilipinoChannel.ph@APACEMEA" group-title="غير مصنف",The Filipino Channel (1080p)
-http://edge02.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-id="TLCArabia.us@SD" tvg-logo="https://i.imgur.com/qcbUHtX.png" group-title="Lifestyle",TLC Arabia (1080p)
 http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryFamilyMiddleEast.us@SD" group-title="غير مصنف",Discovery Family Middle East (1080p)

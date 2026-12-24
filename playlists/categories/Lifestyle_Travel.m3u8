@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Lifestyle;Travel
-#TOTAL: 5
+#TOTAL: 6
 
 #EXTINF:-1,HTVC Travel and Life (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=133
@@ -10,5 +10,7 @@ http://88.212.7.14/live/parpika_hun/index.m3u8
 https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/papi/usergendxs3jk0s9nd.m3u8
 #EXTINF:-1,Voyages & Saveurs (720p)
 https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
+#EXTINF:-1,AMC Living
+http://edge02.cdn.omxx.net/live/es/es/unit/decasa/index.m3u8
 #EXTINF:-1,TV Paprika (Czech Republic)
 http://88.212.15.50/live/test_parpika_tv_sd_hevc/playlist.m3u8

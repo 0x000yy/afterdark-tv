@@ -2,5 +2,5 @@
 #GROUP: Comedy;Movies;Series;Sports
 #TOTAL: 1
 
-#EXTINF:-1,USA Network (720p)
-http://200.32.231.178/USA_NETWORK/index.m3u8
+#EXTINF:-1,USA Network (1080p)
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
