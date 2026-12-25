@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-bein.m3u8
-#DATE: 2026-12-24 19:01:33 UTC
+#DATE: 2026-12-25 06:17:55 UTC
 #TOTAL: 58
 
 #EXTINF:-1 tvg-id="FoodNetworkEMEA.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="Cooking",Food Network EMEA (1080p)
@@ -61,10 +61,6 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_7_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_8_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSportsXtra9.qa@SD" tvg-logo="https://beinsportsksa.net/wp-content/themes/bein/assets/images/channels/beIN_SPORTS_XTRA_Digital_09_Bein.com_.png" group-title="Sports",beIN Sports Xtra 9 (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_9_hd/index.m3u8
-#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" group-title="غير مصنف",Star Movies Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
-#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" group-title="غير مصنف",Star World Middle East (720p)
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports.qa@MENA" group-title="غير مصنف",beIN Sports (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports1.qa@MENA" group-title="غير مصنف",beIN Sports 1 (720p)
@@ -93,6 +89,10 @@ http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_gourmet_hd/index.m3u8
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_jeem_hd/index.m3u8
 #EXTINF:-1 tvg-id="beINSports2.qa@France" group-title="غير مصنف",beIN Sports 2 France
 https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=941422
+#EXTINF:-1 tvg-id="StarMoviesMiddleEast.ae@SD" group-title="غير مصنف",Star Movies Middle East (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_movies_hd/index.m3u8
+#EXTINF:-1 tvg-id="StarWorldMiddleEast.ae@SD" group-title="غير مصنف",Star World Middle East (720p)
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_world_hd/index.m3u8
 #EXTINF:-1 tvg-id="BabyTV.uk@MENA" tvg-logo="https://i.imgur.com/4BDJ5FT.png" group-title="Kids",BabyTV MENA (720p)
 http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
 #EXTINF:-1 tvg-id="CartoonitoMENA.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Cartoonito_-_Logo_2021.svg/960px-Cartoonito_-_Logo_2021.svg.png" group-title="Animation;Kids",Cartoonito MENA (720p)

@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Animation;Music
+#TOTAL: 1
+
+#EXTINF:-1,The Indie Beat Television (720p)
+https://tv.theindiebeat.fm/hls/stream.m3u8
