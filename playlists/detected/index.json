@@ -7,7 +7,7 @@
     "baraem": 1,
     "bbc": 106,
     "bein": 58,
-    "canal": 514,
+    "canal": 515,
     "cartoon": 163,
     "cnn": 42,
     "dazn": 7,
@@ -51,12 +51,12 @@
   },
   "categories": {
     "documentary": 285,
-    "kids": 501,
-    "movies": 907,
-    "music": 853,
-    "news": 1663,
-    "other": 11628,
-    "sports": 651
+    "kids": 506,
+    "movies": 939,
+    "music": 875,
+    "news": 1683,
+    "other": 11577,
+    "sports": 655
   },
-  "total_channels": 16398
+  "total_channels": 16429
 }

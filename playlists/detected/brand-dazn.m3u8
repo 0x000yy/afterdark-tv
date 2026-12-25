@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-dazn.m3u8
-#DATE: 2026-12-25 06:17:55 UTC
+#DATE: 2026-12-25 18:56:06 UTC
 #TOTAL: 7
 
 #EXTINF:-1 tvg-id="ZonaDAZN.it@SD" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="Sports",Zona DAZN (1080p)
@@ -11,7 +11,7 @@ https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8
 https://jmp2.uk/plu-64afe50c5dc16600087f3227.m3u8
 #EXTINF:-1 tvg-id="DAZNCombat.uk@SD" tvg-logo="https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png" group-title="Sports",DAZN Combat (684p)
 https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8
-#EXTINF:-1 tvg-id="DAZN1.uk@Spain" group-title="غير مصنف",DAZN 1 Spain
+#EXTINF:-1 tvg-id="DAZN1.uk@Spain" group-title="غير مصنف",DAZN 1 Spain (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
 #EXTINF:-1 tvg-id="DAZN3.uk@Spain" group-title="غير مصنف",DAZN 3 Spain (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
