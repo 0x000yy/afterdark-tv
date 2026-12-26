@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: detected/brand-fox.m3u8
-#DATE: 2026-12-26 06:11:11 UTC
+#DATE: 2026-12-26 17:57:20 UTC
 #TOTAL: 84
 
 #EXTINF:-1 tvg-id="StarChannel.pt@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Entertainment",Star Channel (Portugal)
@@ -65,10 +65,10 @@ http://186.33.57.100:8000/play/a2on/index.m3u8
 http://186.33.57.100:8000/play/a2r5/index.m3u8
 #EXTINF:-1 tvg-id="FOXCentral.mx@Pamana" group-title="غير مصنف",FOX Central Pamana (1080p)
 http://186.33.57.100:8000/play/a2oo/index.m3u8
-#EXTINF:-1 tvg-id="Fox.pl@SD" tvg-logo="https://i.imgur.com/hSDN9YQ.png" group-title="Entertainment",Fox (Poland)
-http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
 #EXTINF:-1 tvg-id="StarChannel.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="Undefined",Star Channel (Spain) (1080p)
 http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
+#EXTINF:-1 tvg-id="Fox.pl@SD" tvg-logo="https://i.imgur.com/hSDN9YQ.png" group-title="Entertainment",Fox (Poland)
+http://edge02.cdn.omxx.net/live/pl/pl/fox/fox_hd/index.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au@SD" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="News;Sports",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="FoxWeather.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Fox_Weather_logo.svg/960px-Fox_Weather_logo.svg.png" group-title="Weather",Fox Weather (1080p)

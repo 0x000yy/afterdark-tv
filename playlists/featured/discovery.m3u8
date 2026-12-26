@@ -1,12 +1,12 @@
 #EXTM3U
 #PLAYLIST: featured/discovery.m3u8
-#DATE: 2026-12-26 06:11:19 UTC
-#TOTAL: 67
+#DATE: 2026-12-26 17:57:29 UTC
+#TOTAL: 68
 
-#EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" group-title="غير مصنف",Discovery Channel
-http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.bg@SD" group-title="غير مصنف",Discovery Channel
 http://213.91.179.28:8000/play/a044
+#EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" group-title="غير مصنف",Discovery Channel
+http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.hu@SD" group-title="غير مصنف",Discovery Channel
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.Channel.it" tvg-logo="https://i.imgur.com/5IxIFJ0.png" tvg-country="IT" group-title="Italy",Discovery Channel
@@ -27,6 +27,8 @@ http://209.61.12.77:9000/play/a08v/index.m3u8
 http://45.251.32.131:8096/DISCOVERY_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.uk@UK" group-title="غير مصنف",Discovery Channel (720p)
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@SD" group-title="غير مصنف",Discovery Channel (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/disco/usergenrxljmx9sgd09u.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.in@SD" group-title="غير مصنف",Discovery Science (1080p)
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.no@SD" group-title="غير مصنف",Discovery Channel (1080p)

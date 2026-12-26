@@ -4,10 +4,10 @@
 
 #EXTINF:-1,Nostalgia (Bulgaria)
 http://213.91.179.28:8000/play/a03q
-#EXTINF:-1,Classic TV
-https://clshls.wns.live/hls/stream.m3u8
 #EXTINF:-1,TV4 Guld (720p)
 http://edge02.cdn.omxx.net/live/se/se/unit/tv4_guld/index.m3u8
+#EXTINF:-1,Classic TV
+https://clshls.wns.live/hls/stream.m3u8
 #EXTINF:-1,Rotana Classic (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8
 #EXTINF:-1,Thikrayat TV (1080p)
@@ -20,8 +20,6 @@ https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-a
 https://jmp2.uk/plu-63eb9dc84e83e70008abea92.m3u8
 #EXTINF:-1,Pluto TV Desenhos Classicos
 https://jmp2.uk/plu-655e5c4d2c46f3000877a54b.m3u8
-#EXTINF:-1,TeleNostalgia (1080p)
-http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1,ANTENNA 70s Movies
 https://live.antenna-tv.com/70s/index.m3u8
 #EXTINF:-1,ANTENNA 80s Movies
@@ -34,6 +32,8 @@ https://live.antenna-tv.com/noir/index.m3u8
 http://176.118.197.101/Nostalgiya/index.m3u8
 #EXTINF:-1,Retro (576p)
 http://176.118.197.101/Retro/index.m3u8
+#EXTINF:-1,TeleNostalgia (1080p)
+http://38.134.250.110:8000/play/a01q/index.m3u8
 #EXTINF:-1,TVN3 (1080p) [Geo-blocked]
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
 #EXTINF:-1,Classic TV: Families CA

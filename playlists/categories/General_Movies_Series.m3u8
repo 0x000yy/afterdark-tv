@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: General;Movies;Series
+#TOTAL: 1
+
+#EXTINF:-1,REDE SBC
+https://video01.brascast.com/rede1250/rede1250/playlist.m3u8
