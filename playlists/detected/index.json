@@ -12,7 +12,7 @@
     "cnn": 42,
     "dazn": 7,
     "discovery": 48,
-    "disney": 44,
+    "disney": 47,
     "dubai": 12,
     "espn": 28,
     "eurosport": 28,
@@ -32,7 +32,7 @@
     "natgeo": 31,
     "nba": 6,
     "nfl": 4,
-    "nick": 81,
+    "nick": 83,
     "oman": 148,
     "osn": 29,
     "palestine": 11,
@@ -50,13 +50,13 @@
     "yemen": 2
   },
   "categories": {
-    "documentary": 285,
-    "kids": 506,
-    "movies": 939,
-    "music": 875,
-    "news": 1683,
-    "other": 11577,
+    "documentary": 284,
+    "kids": 511,
+    "movies": 933,
+    "music": 878,
+    "news": 1682,
+    "other": 11562,
     "sports": 655
   },
-  "total_channels": 16429
+  "total_channels": 16414
 }

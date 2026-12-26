@@ -1,7 +1,9 @@
 #EXTM3U
 #GROUP: News;Sports
-#TOTAL: 2
+#TOTAL: 3
 
+#EXTINF:-1,Club TV (Italy) (576p)
+https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
 #EXTINF:-1,Africa 24 Sport (1080p)
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
 #EXTINF:-1,Fox Sports News (1080p)

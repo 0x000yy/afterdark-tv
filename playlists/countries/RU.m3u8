@@ -1,7 +1,9 @@
 #EXTM3U
 #COUNTRY: RU
-#TOTAL: 45
+#TOTAL: 46
 
+#EXTINF:-1,Первый канал
+https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
 #EXTINF:-1,Матч ТВ Ⓢ
 https://streaming.televizor-24-tochka.ru/live/6.m3u8
 #EXTINF:-1,НТВ Ⓢ

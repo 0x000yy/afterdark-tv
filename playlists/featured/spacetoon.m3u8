@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: featured/spacetoon.m3u8
-#DATE: 2026-12-25 18:56:11 UTC
+#DATE: 2026-12-26 06:11:18 UTC
 #TOTAL: 22
 
 #EXTINF:-1 tvg-id="SpacetoonArabic.ae@SD" group-title="غير مصنف",Spacetoon Arabic (576p)
@@ -9,7 +9,7 @@ https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="غير مصنف",Space TV
 https://az.tvstream.az/hls/stream8/stream.m3u8
-#EXTINF:-1 tvg-id="SpaceTV.az@SD" group-title="غير مصنف",Space TV (1080p)
+#EXTINF:-1 tvg-id="SpaceTV.az@SD" tvg-logo="https://i.imgur.com/ufvVQJH.png" group-title="General",Space TV (1080p)
 https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-id="Spektrum.cz@SD" group-title="غير مصنف",Spektrum
 http://88.212.15.50/live/test_spektrum/playlist.m3u8
