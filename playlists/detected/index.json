@@ -10,7 +10,7 @@
     "cartoon": 153,
     "cnn": 41,
     "dazn": 3,
-    "discovery": 40,
+    "discovery": 45,
     "disney": 40,
     "dubai": 12,
     "espn": 25,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 269,
-    "kids": 466,
-    "movies": 853,
-    "music": 874,
-    "news": 1653,
-    "other": 11337,
-    "sports": 552
+    "documentary": 272,
+    "kids": 455,
+    "movies": 829,
+    "music": 853,
+    "news": 1640,
+    "other": 11416,
+    "sports": 549
   },
-  "total_channels": 15922
+  "total_channels": 15933
 }
