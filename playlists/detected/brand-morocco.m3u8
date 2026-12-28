@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-morocco.m3u8
-#DATE: 2026-12-27 18:19:24 UTC
-#TOTAL: 13
+#DATE: 2026-12-28 06:49:03 UTC
+#TOTAL: 12
 
 #EXTINF:-1 tvg-id="NRTTV.iq@SD" tvg-logo="https://i.imgur.com/uGKGtbW.png" group-title="News",NRT TV (720p) [Not 24/7]
 https://media.streambrothers.com:1936/8226/8226/playlist.m3u8
@@ -19,8 +19,6 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 #EXTINF:-1 tvg-id="Medi1TVMaghreb.ma@SD" tvg-logo="https://i.imgur.com/F5OFQsp.jpeg" group-title="News",Medi1TV Maghreb (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
-#EXTINF:-1 tvg-id="2MMENA.ma@SD" group-title="غير مصنف",2M MENA (576p)
-http://edge02.cdn.omxx.net/live/ar/ma/xx/2m/index.m3u8
 #EXTINF:-1 tvg-id="Medi1TVAfrique.ma@SD" group-title="غير مصنف",Medi1TV Afrique (1080p) (DVR) (1080p)
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8
 #EXTINF:-1 tvg-id="Medi1TVArabic.ma@SD" group-title="غير مصنف",Medi 1 TV Arabic (1080p) (DVR) (1080p)
