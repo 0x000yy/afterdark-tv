@@ -1,17 +1,15 @@
 #EXTM3U
 #GROUP: Cooking
-#TOTAL: 34
+#TOTAL: 33
 
 #EXTINF:-1,Kitchen TV (576p)
 http://213.91.179.28:8000/play/a03n
 #EXTINF:-1,Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
-#EXTINF:-1,Asian Food Network Vietnam (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=215
-#EXTINF:-1,Food Network (Hungary)
-http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1,Masala TV
 https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
+#EXTINF:-1,Food Network (Hungary)
+http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1,Dens Food Channel [Not 24/7]
 https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 #EXTINF:-1,Chefi la cutite (576p)

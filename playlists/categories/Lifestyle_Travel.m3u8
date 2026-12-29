@@ -1,9 +1,7 @@
 #EXTM3U
 #GROUP: Lifestyle;Travel
-#TOTAL: 5
+#TOTAL: 4
 
-#EXTINF:-1,HTVC Travel and Life (1080p)
-https://freem3u.xyz/api/live/play.m3u8?vid=133
 #EXTINF:-1,TV Paprika (Hungary)
 http://88.212.7.14/live/parpika_hun/index.m3u8
 #EXTINF:-1,TV Paprika (Romania) (576i)
