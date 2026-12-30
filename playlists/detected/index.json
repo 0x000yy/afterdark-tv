@@ -16,7 +16,7 @@
     "espn": 25,
     "eurosport": 24,
     "fox": 80,
-    "hbo": 30,
+    "hbo": 31,
     "iraq": 37,
     "jazeera": 31,
     "jordan": 12,
@@ -39,8 +39,8 @@
     "rotana": 19,
     "saudi": 13,
     "shahid": 2,
-    "sky": 48,
-    "spacetoon": 18,
+    "sky": 49,
+    "spacetoon": 19,
     "sudan": 2,
     "supersport": 16,
     "syria": 10,
@@ -48,13 +48,13 @@
     "yemen": 1
   },
   "categories": {
-    "documentary": 277,
-    "kids": 461,
-    "movies": 858,
-    "music": 876,
-    "news": 1669,
-    "other": 11332,
-    "sports": 558
+    "documentary": 276,
+    "kids": 455,
+    "movies": 857,
+    "music": 872,
+    "news": 1672,
+    "other": 11349,
+    "sports": 559
   },
-  "total_channels": 15946
+  "total_channels": 15955
 }
