@@ -1,9 +1,7 @@
 #EXTM3U
 #GROUP: Entertainment;General
-#TOTAL: 9
+#TOTAL: 8
 
-#EXTINF:-1,HTV2 (720p)
-https://dethich.pw/htv2/index.m3u8
 #EXTINF:-1,Super+ (360p)
 http://dtv.vol.net.ua/super_plus/index.m3u8
 #EXTINF:-1,Ray TV HD

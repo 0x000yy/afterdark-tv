@@ -15,7 +15,7 @@
     "dubai": 12,
     "espn": 25,
     "eurosport": 24,
-    "fox": 81,
+    "fox": 82,
     "hbo": 34,
     "iraq": 37,
     "jazeera": 31,
@@ -31,13 +31,13 @@
     "natgeo": 30,
     "nba": 4,
     "nfl": 2,
-    "nick": 63,
-    "oman": 172,
+    "nick": 64,
+    "oman": 173,
     "osn": 2,
     "palestine": 11,
     "qatar": 17,
     "rotana": 19,
-    "saudi": 13,
+    "saudi": 14,
     "shahid": 2,
     "sky": 50,
     "spacetoon": 19,
@@ -49,12 +49,12 @@
   },
   "categories": {
     "documentary": 288,
-    "kids": 459,
-    "movies": 872,
-    "music": 871,
-    "news": 1675,
-    "other": 11421,
-    "sports": 566
+    "kids": 465,
+    "movies": 874,
+    "music": 878,
+    "news": 1681,
+    "other": 11369,
+    "sports": 567
   },
-  "total_channels": 16067
+  "total_channels": 16037
 }

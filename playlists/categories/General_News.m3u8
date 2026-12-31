@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: General;News
-#TOTAL: 19
+#TOTAL: 18
 
 #EXTINF:-1,Arirang TV (1080p)
 http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
@@ -12,10 +12,8 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/pl
 https://stream.tvkstella.pl/stella/stella.m3u8
 #EXTINF:-1,Dong Nai TV 1 (720p)
 https://vtvgolive-ott3.vtvdigital.vn/live/dongnai1tv/chunklist_2.m3u8
-#EXTINF:-1,HTV9 (720p)
-https://dethich.pw/htv9/index.m3u8
-#EXTINF:-1,Vinh Long TV 1 (720p)
-https://dethich.pw/thvl1/index.m3u8
+#EXTINF:-1,Vinh Long TV 1 (576p) [Not 24/7]
+http://125hvt.ddns.net:21585/thvl1/playlist.m3u8
 #EXTINF:-1,Seraj TV (1080i)
 https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8
 #EXTINF:-1,PRO TV Chisinau (576p)
