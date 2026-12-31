@@ -1,0 +1,6 @@
+#EXTM3U
+#GROUP: Entertainment;General;Music
+#TOTAL: 1
+
+#EXTINF:-1,ZikaTV (720p)
+https://tv.zikamansle.fr/flux-direct/live.m3u8

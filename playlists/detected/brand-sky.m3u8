@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: detected/brand-sky.m3u8
-#DATE: 2026-12-30 23:43:53 UTC
-#TOTAL: 49
+#DATE: 2026-12-31 06:35:34 UTC
+#TOTAL: 50
 
 #EXTINF:-1 tvg-id="SkyNewsUrdu.pk@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/sky-news-urdu-pk.png" group-title="News",Sky News Urdu (720p)
 https://lbgo.bozztv.com/ssh101/ssh101/skynews/playlist.m3u8
@@ -33,8 +33,6 @@ http://200.115.120.1:8000/play/ca82266/index.m3u8
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyArts.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1752.png" group-title="Undefined",Sky Arts (1080p)
 http://94.130.33.171:8089/20/index.m3u8
-#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="Undefined",Sky Mix (1080p)
-http://94.130.33.171:8089/43/index.m3u8
 #EXTINF:-1 tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png" group-title="Sports",Sky Sports Main Event (1080p)
 http://94.130.33.171:8089/115/index.m3u8
 #EXTINF:-1 tvg-id="SkySportF1.de@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Sky_Sport_F1_-_Logo_2020.svg/960px-Sky_Sport_F1_-_Logo_2020.svg.png" group-title="Sports",Sky Sport F1
@@ -49,24 +47,28 @@ http://94.130.48.67:8042/stream/49/index.m3u8
 http://94.130.48.67:8042/stream/55/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-logo="https://i.imgur.com/kQ6cVNx.png" group-title="Sports",Sky Sport Top Event
 http://94.130.48.67:8042/stream/50/index.m3u8
+#EXTINF:-1 tvg-id="SkyKids.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1147.png" group-title="Kids",Sky Kids (720p)
+http://85.237.89.70:9590/uk-s/Sky-Kids-HD/index.m3u8
+#EXTINF:-1 tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="Undefined",Sky Mix (1080p)
+http://94.130.33.171:8089/43/index.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" tvg-logo="https://i.imgur.com/ya5xpUL.png" group-title="Music",Sky Folk TV (720p) [Not 24/7]
 https://eu.live.skyfolk.mk/live.m3u8
 #EXTINF:-1 tvg-id="BlueSkyTV.gr@SD" tvg-logo="https://i.imgur.com/C9CormG.png" group-title="General",Blue Sky TV (720p)
 https://cdn5.smart-tv-data.com/bluesky/bluesky-live/playlist.m3u8
 #EXTINF:-1 tvg-id="SkyFolkTV.mk@SD" group-title="غير مصنف",Sky Folk TV (720p) [Not 24/7]
 https://skyfolk.mk/live.m3u8
-#EXTINF:-1 tvg-id="HGTV.nz@SD" group-title="غير مصنف",HGTV (1080p)
-https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
-#EXTINF:-1 tvg-id="Three.nz@SD" group-title="غير مصنف",Three (576p) [Geo-blocked]
-https://sky-three-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-three-prod-v1/03b4d8aa-0335-4565-b68f-acff084906c3/2.m3u8
-#EXTINF:-1 tvg-id="SkyOpen.nz@SD" group-title="غير مصنف",Sky Open (576p) [Geo-blocked]
-https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-sky-open-prod-v1/8407b73a-e2fe-4f93-b8f6-c08b01739675/0.m3u8
-#EXTINF:-1 tvg-id="Bravo.nz@SD" group-title="غير مصنف",Bravo (576p) [Geo-blocked]
+#EXTINF:-1 tvg-id="Bravo.nz@SD" tvg-logo="https://i.imgur.com/hphQ2kw.png" group-title="Undefined",Bravo (New Zealand) (576p) [Geo-blocked]
 https://sky-bravo-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-bravo-prod-v1/751c01e0-26a3-4ede-b230-c6f707f9a9a0/0.m3u8
-#EXTINF:-1 tvg-id="Rush.nz@SD" group-title="غير مصنف",Rush (576p) [Geo-blocked]
-https://sky-rush-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-rush-prod-v1/87d528c4-aa34-40c6-a827-29420b7e625d/0.m3u8
-#EXTINF:-1 tvg-id="eden.nz@SD" group-title="غير مصنف",eden (576p) [Geo-blocked]
+#EXTINF:-1 tvg-id="eden.nz@SD" tvg-logo="https://i.imgur.com/Aynl8eW.png" group-title="General",eden (576p) [Geo-blocked]
 https://sky-eden-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-eden-prod-v1/42b13924-8352-492e-8c72-de300a27efa9/1.m3u8
+#EXTINF:-1 tvg-id="HGTV.nz@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle",HGTV (New Zealand) (1080p)
+https://mediapackage-sky-hgtv-source.fullscreen.nz/index.m3u8
+#EXTINF:-1 tvg-id="Rush.nz@SD" tvg-logo="https://i.imgur.com/q7kj4jo.png" group-title="Undefined",Rush (576p) [Geo-blocked]
+https://sky-rush-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-rush-prod-v1/87d528c4-aa34-40c6-a827-29420b7e625d/0.m3u8
+#EXTINF:-1 tvg-id="SkyOpen.nz@SD" tvg-logo="https://i.imgur.com/eYyYojh.png" group-title="Undefined",Sky Open (576p) [Geo-blocked]
+https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-sky-open-prod-v1/8407b73a-e2fe-4f93-b8f6-c08b01739675/0.m3u8
+#EXTINF:-1 tvg-id="Three.nz@SD" tvg-logo="https://i.imgur.com/kc57D8T.png" group-title="General",Three (576p) [Geo-blocked]
+https://sky-three-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-three-prod-v1/03b4d8aa-0335-4565-b68f-acff084906c3/2.m3u8
 #EXTINF:-1 tvg-id="FoxSportsNews.au@SD" group-title="غير مصنف",Fox Sports News (1080p)
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1 tvg-id="News24.au@SD" group-title="غير مصنف",News24 (1080p)

@@ -1,12 +1,12 @@
 #EXTM3U
 #PLAYLIST: featured/disney.m3u8
-#DATE: 2026-12-30 23:43:58 UTC
+#DATE: 2026-12-31 06:35:39 UTC
 #TOTAL: 37
 
-#EXTINF:-1 tvg-id="DisneyJunior.cz@SD" group-title="غير مصنف",Disney Junior
-http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyXD.pl@SD" group-title="غير مصنف",Disney XD (576p)
 http://185.227.34.179:8080/disney-xd/index.m3u8
+#EXTINF:-1 tvg-id="DisneyJunior.cz@SD" group-title="غير مصنف",Disney Junior
+http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 #EXTINF:-1 tvg-id="DisneyJr.fr@SD" group-title="غير مصنف",Disney Jr. (576p)
 http://41.205.64.66/DISNEY-JUNIOR/index.m3u8
 #EXTINF:-1 tvg-id="DisneyJunior.ro@SD" group-title="غير مصنف",Disney Junior
