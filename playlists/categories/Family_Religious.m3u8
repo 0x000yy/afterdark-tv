@@ -1,8 +1,6 @@
 #EXTM3U
 #GROUP: Family;Religious
-#TOTAL: 2
+#TOTAL: 1
 
-#EXTINF:-1,TV Famille (720p)
-https://streamer1.streamhost.org/salive/GMItvfh/playlist.m3u8
 #EXTINF:-1,BYU TV (1080p)
 https://d13j8jpstr8iqz.cloudfront.net/BYUtv.m3u8

@@ -1,6 +1,6 @@
 #EXTM3U
 #PLAYLIST: featured/super-sport.m3u8
-#DATE: 2027-01-01 07:07:17 UTC
+#DATE: 2027-01-01 20:08:51 UTC
 #TOTAL: 32
 
 #EXTINF:-1 tvg-id="SuperscreenTV.ng" tvg-logo="https://i.imgur.com/DuhRy48.png" tvg-country="NG" group-title="Nigeria",Superscreen TV
@@ -47,7 +47,7 @@ http://109.94.1.3:8080/132/index.m3u8
 http://uk4.streamingpulse.com:1935/SuperJtv/SuperJtv/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperGeroi.ru@SD" tvg-logo="https://i.imgur.com/c0zZUR1.png" group-title="Kids",SuperGeroi (1080p)
 http://31.148.48.15/Malish_TV/index.m3u8
-#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-logo="https://i.imgur.com/KYtJp8F.png" group-title="Entertainment",Super Cable
+#EXTINF:-1 tvg-id="SuperCable.cr@SD" tvg-logo="https://i.postimg.cc/PJ46GHTH/SC.jpg" group-title="Entertainment",Super Cable
 http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 #EXTINF:-1 tvg-id="SuperyachtTV.mc@SD" group-title="غير مصنف",Superyacht TV (1080p)
 https://sy.wns.live/hls/stream.m3u8
