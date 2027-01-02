@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/discovery.m3u8
-#DATE: 2027-01-02 06:33:56 UTC
-#TOTAL: 69
+#DATE: 2027-01-02 18:37:29 UTC
+#TOTAL: 71
 
 #EXTINF:-1 tvg-id="DiscoveryChannel.cz@SD" group-title="غير مصنف",Discovery Channel
 http://88.212.15.50/live/test_discovery_hd_hevc/playlist.m3u8
@@ -17,6 +17,8 @@ https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out
 http://45.251.32.131:8096/DISCOVERY_KIDS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.in@SD" group-title="غير مصنف",Discovery Turbo (576p)
 http://45.251.32.131:8096/DISCOVERY_TURBO/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryTurbo.uk@SD" group-title="غير مصنف",Discovery Turbo (576p)
+http://85.237.89.70:9590/uk-s/Discovery-Turbo/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.us@SD" group-title="غير مصنف",Discovery Turbo (720p)
 http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryTurbo.it@SD" group-title="غير مصنف",Discovery Turbo (1080p)
@@ -43,6 +45,8 @@ http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryChannel.it@HD" group-title="غير مصنف",Discovery Channel HD (720p)
 http://102.129.186.182:81/discovery/index.m3u8
+#EXTINF:-1 tvg-id="DiscoveryChannel.ro@HD" group-title="غير مصنف",Discovery Channel HD (1080i)
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=1444150
 #EXTINF:-1 tvg-id="DiscoveryChannel.in@HD" group-title="غير مصنف",Discovery Channel HD (1080p)
 http://45.251.32.131:8096/DISCOVERY_HD/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryAsiaTaiwan.tw@SD" tvg-logo="https://i.imgur.com/foLICwL.png" group-title="Entertainment",Discovery Asia Taiwan (1080p)

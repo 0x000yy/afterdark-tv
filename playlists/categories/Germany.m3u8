@@ -1,6 +1,6 @@
 #EXTM3U
 #GROUP: Germany
-#TOTAL: 16
+#TOTAL: 15
 
 #EXTINF:-1,ZDF Ⓖ
 http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
@@ -12,8 +12,6 @@ https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/26658/26658_264_live.m3u8
 #EXTINF:-1,Euronews Deutsch Ⓨ
 https://www.youtube.com/euronewsde/live
-#EXTINF:-1,ONE Ⓖ
-https://mcdn-one.ard.de/ardone/hls/master.m3u8
 #EXTINF:-1,Phoenix Ⓖ
 https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
 #EXTINF:-1,Tagesschau24

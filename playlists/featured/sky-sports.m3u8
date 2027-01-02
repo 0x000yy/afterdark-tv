@@ -1,7 +1,7 @@
 #EXTM3U
 #PLAYLIST: featured/sky-sports.m3u8
-#DATE: 2027-01-02 06:33:50 UTC
-#TOTAL: 15
+#DATE: 2027-01-02 18:37:24 UTC
+#TOTAL: 16
 
 #EXTINF:-1 tvg-id="SkySportsPlus.uk@HD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3839.png" group-title="Sports",Sky Sports+
 http://15.204.22.117/stream/1531/index.m3u8
@@ -29,6 +29,8 @@ http://200.115.120.1:8000/play/ca82266/index.m3u8
 http://15.204.22.117/stream/838/index.m3u8
 #EXTINF:-1 tvg-id="SkySportsRacing.uk@UK" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1354.png" group-title="Sports",Sky Sports Racing
 http://15.204.22.117/stream/845/index.m3u8
+#EXTINF:-1 tvg-id="SkySportsTennis.uk@SD" tvg-logo="https://i.postimg.cc/nLCng5F3/Sky-Sports-Tennis.png" group-title="Sports",Sky Sports Tennis
+http://15.204.22.117/stream/841/index.m3u8
 #EXTINF:-1 tvg-id="SkySportsFootball.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3838.png" group-title="Sports",Sky Sports Football
 http://15.204.22.117/stream/837/index.m3u8
 #EXTINF:-1 tvg-id="SkySportTopEvent.de@SD" tvg-logo="https://i.imgur.com/kQ6cVNx.png" group-title="Sports",Sky Sport Top Event
